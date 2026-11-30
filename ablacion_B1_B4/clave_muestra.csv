@@ -1,0 +1,411 @@
+id,farmaco,anotado,extraido,score,decision
+1,INACID 25 mg CAPSULAS DURAS,Empeoramiento de la epilepsia,Exacerbación de colitis,0.4156593680381775,rechazado
+2,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,anemia hemolítica,anemia,0.72,aceptado
+3,INACID 25 mg CAPSULAS DURAS,Empeoramiento de la enfermedad de Parkinson,Empeoramiento de la epilepsia o de la enfermedad de Parkinson,0.87,aceptado
+4,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Glactorrea,galactorrea,0.6042811274528503,rechazado
+5,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Disminución de la producción de lágrimas (a tener en cuenta si se utiliza lentes de contacto),disminución de la producción de lágrimas,0.8,aceptado
+6,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Espasmos y calambres musculares,Hemorragia gastrointestinal,0.31115925312042236,rechazado
+7,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Malestar general,malestar,0.8,aceptado
+8,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Alveolitis alérgica,alveolitis alérgica/neumonía eosinofílica,0.84,aceptado
+9,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Fotosensibilidad,reacción de fotosensibilidad,0.84,aceptado
+10,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Endurecimiento del lugar de administración,sin respuesta a estímulos,0.28650355339050293,rechazado
+11,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Rabdomiolisis,Insuficiencia cardiaca,0.24831515550613403,rechazado
+12,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Convulsión,convulsiones,0.73,aceptado
+13,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Neuropatía óptica,neuropatía sensorial periférica,0.78,aceptado
+14,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Infecciones respiratorias,Infecciones bacterianas,0.75,aceptado
+15,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Neutrófilos elevados,recuento de neutrófilos aumentado,0.74,aceptado
+16,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Dolor orofaríngeon,Dolor orofaríngeo,0.94,aceptado
+17,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Inflamación de las articulaciones,rigidez de las articulaciones,0.75,aceptado
+18,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de enzimas hepáticas,"Aumento de enzimas hepáticas (ALT/AST, fosfatasa alcalina, GGT)",0.87,aceptado
+19,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia respiratoria aguda,Insuficiencia cardiaca,0.6508215665817261,rechazado
+20,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,hipotensión ortostática,hipotensión,0.79,aceptado
+21,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Monocitos elevados,recuento de monocitos aumentado,0.75,aceptado
+22,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Cefalea,cefaleas,0.86,aceptado
+23,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Basófilos elevados,recuento de basófilos aumentado,0.7061205506324768,rechazado
+24,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Cambio del color de la lengua,cambio de color de la lengua,0.99,aceptado
+25,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Síndrome de abstinencia a medicamentos,sin respuesta a estímulos,0.34263545274734497,rechazado
+26,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,somnolencia,fatiga,0.491132527589798,rechazado
+27,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Anosgarmia,galactorrea,0.3192156255245209,rechazado
+28,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Hipotensión,hipotensión ortostática,0.79,aceptado
+29,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de enzimas hepáticas,Aumento de enzimas hepáticos,0.99,aceptado
+30,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Infección del tracto respiratorio superior,infección del tracto respiratorio,0.87,aceptado
+31,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Infarto de miocardiom,Isquemia de miocardio,0.72,aceptado
+32,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento de la creatinina,Aumento de la sed,0.5468840599060059,rechazado
+33,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Mareos,mareo,0.76,aceptado
+34,"BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",Alucinación,Alucinaciones,0.89,aceptado
+35,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Alteración de la marcha,sin respuesta a estímulos,0.33340978622436523,rechazado
+36,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Reacciones graves de hipersensibilidad sistémica aguda,shock anafiláctico,0.5353885889053345,rechazado
+37,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Isquemia,isquemia cerebral,0.82,aceptado
+38,ADIRO 100 MG COMPRIMIDOS GASTRORRESISTENTES EFG,Epixtasis,Epistaxis,0.36872661113739014,rechazado
+39,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Empeoramiento de la enfermedad crónica  EPOC ,Empeoramiento de la enfermedad pulmonar obstructiva crónica (EPOC),0.84,aceptado
+40,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hiperpigmentación de la piel,Hipopigmentación de la piel,0.91,aceptado
+41,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Congestión pulmonar,congestión del tracto respiratorio,0.73,aceptado
+42,INACID 25 mg CAPSULAS DURAS,Cansancio,Cansancio (incluido malestar y languidez),0.8,aceptado
+43,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hemorragia cerebral,Hemorragia gastrointestinal,0.707735002040863,rechazado
+44,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la LDH,Aumento de la sed,0.5491560697555542,rechazado
+45,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Retención de líquidos,Hemorragia gastrointestinal,0.4177861213684082,rechazado
+46,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,edema,Edema cerebral,0.72,aceptado
+47,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Sed,síncope,0.32251107692718506,rechazado
+48,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Ginecomastia,Insuficiencia cardiaca,0.38751164078712463,rechazado
+49,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Aumentto de las transaminasas,aumento de la gamma-glutamiltransferasa,0.76,aceptado
+50,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,"Somnolencia, cefalea",Somnolencia,0.82,aceptado
+51,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución del calcio,Aumento de la sed,0.4356803894042969,rechazado
+52,"BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",Derilio,Delirio,0.45064300298690796,rechazado
+53,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Aumento de la aspartato aminotransferasa,Aumento de la alanina aminotransferasa,0.81,aceptado
+54,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Diarrea hemorrágica,"Diarrea - hemorrágica, que en casos muy raros, puede ser indicativa de enterocolitis, incluyendo colitis pseudomembranosa",0.76,aceptado
+55,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Discinesia,discinesia tardía,0.87,aceptado
+56,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Glucosa elevada,glucosa en sangre aumentada,0.85,aceptado
+57,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento del calcio,Aumento de la sed,0.56663978099823,rechazado
+58,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Consgestión del tracto respiratorio,congestión pulmonar,0.5606101751327515,rechazado
+59,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Hipotensión ortostática,hipotensión,0.79,aceptado
+60,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,SIHAD,síntomas extrapiramidales,0.20571723580360413,rechazado
+61,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,DIsminución de hemoglobina,Aumento de la sed,0.4259239435195923,rechazado
+62,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sequedad de boca,Sequedad de la boca,0.97,aceptado
+63,METASEDIN 30 mg COMPRIMIDOS,Disminución de la potencia sexual,Disminución de la libido,0.83,aceptado
+64,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Recuento disminuido de linfocitos,recuento de linfocitos disminuido,0.96,aceptado
+65,SUXAMETONIO ETHYPHARM 50 MG/ML SOLUCION INYECTABLE Y PARA PERFUSIÓN EFG,Arritmias,Arritmias (incluidas arritmias ventriculares),0.75,aceptado
+66,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,"Incremento de transaminasas (AST, ALT)",aspartato aminotransferasa aumentada,0.72,aceptado
+67,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Edema cerebral,Insuficiencia cardiaca,0.3675249218940735,rechazado
+68,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de peso,Insuficiencia cardiaca,0.30673500895500183,rechazado
+69,INACID 25 mg CAPSULAS DURAS,Aumento de las transaminasas séricas (3 veces por encima del límite normal),Aumento de las transaminasas séricas,0.9,aceptado
+70,INACID 25 mg CAPSULAS DURAS,Insuficiencia renal,Anemia hemolítica,0.44549402594566345,rechazado
+71,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Arritmia incluyendo taquicardia ventricular,arritmia incluida taquicardia ventricular,0.96,aceptado
+72,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Síndrome de eritrodisestesia palmoplantar,Síndrome de eritrodisestesia palmo-plantar,0.92,aceptado
+73,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dolor musculoesquelético ,Insuficiencia cardiaca,0.31602364778518677,rechazado
+74,Sulmetin simple 150 mg/ml solución inyectable y para perfusión,pérdida de reflejo tendinoso,pérdida del reflejo tendinoso,0.97,aceptado
+75,INACID 25 mg CAPSULAS DURAS,Movimientos involuntarios,Movimientos musculares involuntarios,0.92,aceptado
+76,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Anafilaxia,Anafilaxias,0.93,aceptado
+77,INACID 25 mg CAPSULAS DURAS,Hemorragia en el cólon sigmoide,Hemorragia gastrointestinal,0.72,aceptado
+78,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Isquemia cerebral sin respuesta a estímulos,sin respuesta a estímulos,0.6423784494400024,rechazado
+79,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hemorragia tumoral,Hemorragia tumoral/necrosis tumoral,0.91,aceptado
+80,SULFADIAZINA REIG JOFRE 500 MG COMPRIMIDOS,síndrome de Stevens-Johnson,síndrome de Stevens-Johnson (SSJ),0.93,aceptado
+81,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hematuria,Hemorragia gastrointestinal,0.5651834011077881,rechazado
+82,ADIRO 100 MG COMPRIMIDOS GASTRORRESISTENTES EFG,Anemia hemolítica,Anemia hemorrágica,0.83,aceptado
+83,SULFADIAZINA REIG JOFRE 500 MG COMPRIMIDOS,insomio,insomnio,0.78,aceptado
+84,ATROVENT MONODOSIS 500 mcg/ 2ml SOLUCION PARA INHALACION POR NEBULIZADOR,Mareo,mareos,0.76,aceptado
+85,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,mialgia,Hemorragia gastrointestinal,0.2713741064071655,rechazado
+86,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Deshidratación,Decoloración de la piel,0.4531767964363098,rechazado
+87,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento de urea en sangre,urea en sangre aumentada,0.84,aceptado
+88,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Herpes zoster,Herpes simplex,0.73,aceptado
+89,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Insuficiencia ventricular izquierda,Insuficiencia cardiaca,0.74,aceptado
+90,Sulmetin simple 150 mg/ml solución inyectable y para perfusión,vasodilatación consensación de calor,vasodilatación con sensación de calor,0.8,aceptado
+91,INACID 25 mg CAPSULAS DURAS,Anemia aplásica y hemolítica,Anemia aplástica,0.86,aceptado
+92,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Daño hepático grave,Shock anafiláctico,0.3959052264690399,rechazado
+93,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Cuerpo lúteo hemorrágico,Hemorragia gastrointestinal,0.5930382609367371,rechazado
+94,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución de la glucemia no basal,Aumento de la sed,0.48314160108566284,rechazado
+95,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Flebitis,Flebitis/tromboflebitis,0.81,aceptado
+96,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Polaquiuria,poliuria,0.73,aceptado
+97,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución de la albúmina,Aumento de la sed,0.45922958850860596,rechazado
+98,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Deshinibición,Desinhibición,0.72,aceptado
+99,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Parestesias,parestesia,0.79,aceptado
+100,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Reacción anafiláctica,reacciones anafilácticas,0.93,aceptado
+101,METASEDIN 30 mg COMPRIMIDOS,Disminución de la líbido,Disminución de la potencia sexual,0.83,aceptado
+102,INACID 25 mg CAPSULAS DURAS,Anorexia,Dispepsia,0.37817779183387756,rechazado
+103,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Pérdida de audición,Deficiencia auditiva,0.72,aceptado
+104,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la amilasa sérica,Insuficiencia cardiaca,0.3142167031764984,rechazado
+105,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,Convulsión,convulsiones,0.73,aceptado
+106,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,erupción,Erupciones bullosas,0.76,aceptado
+107,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Epixtasis,epistaxis,0.36872661113739014,rechazado
+108,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Broncoespasmo,broncoespasmo en pacientes con asma bronquial o con historia de obstrucción de las vías aéreas,0.76,aceptado
+109,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Descenso de leucocitos,descensos en leucocitos,0.93,aceptado
+110,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Agranulositosis,agranulocitosis,0.81,aceptado
+111,MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Bloqueo auriculoventricular,"Bloqueo auriculoventricular (1°, 2°, 3°)",0.88,aceptado
+112,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hemorragia del tracto urinario,Hemorragia rectal,0.72,aceptado
+113,INACID 25 mg CAPSULAS DURAS,Estomatitis,Estomatitis ulcerosa,0.85,aceptado
+114,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Retraso en el crecimiento en niños y adolescentes,Insuficiencia cardiaca,0.314200758934021,rechazado
+115,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Taquiarritmia,taquicardia,0.77,aceptado
+116,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Obstrucción ilíaca,Hemorragia gastrointestinal,0.4058624505996704,rechazado
+117,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,hipotensión,hipotensión ortostática,0.79,aceptado
+118,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Erupciones bullosas,Hemorragia gastrointestinal,0.314617395401001,rechazado
+119,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Disminución de la temperatura corporal,sin respuesta a estímulos,0.37910521030426025,rechazado
+120,METASEDIN 30 mg COMPRIMIDOS,Mareos ,Mareo,0.76,aceptado
+121,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Artritis,Insuficiencia cardiaca,0.29771876335144043,rechazado
+122,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Infecciones fúngicas,Infecciones fúngicas incluyendo infección por Cándida,0.83,aceptado
+123,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Neuritis óptica,Neuropatía óptica,0.85,aceptado
+124,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Aumento de apetito,aumento de peso,0.73,aceptado
+125,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Disnminución del apetito,disminución del apetito,0.95,aceptado
+126,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Descenso de plaquetas,descensos en plaquetas,0.93,aceptado
+127,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Cansancio,fatiga,0.5083343982696533,rechazado
+128,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Incremento de transaminasas y fosfatasa alcalina,elevaciones de las enzimas hepáticas,0.7081122994422913,rechazado
+129,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Reacción medicamentosa con eosinofilia y síntomas sistémicos (DRESS),síndrome de rash medicamentoso con eosinofilia y síntomas sistémicos (DRESS),0.86,aceptado
+130,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,somnolencia,síndrome de retirada en recién nacidos,0.3875109851360321,rechazado
+131,INACID 25 mg CAPSULAS DURAS,Estomatitis ulcerosa,Estomatitis,0.85,aceptado
+132,INACID 25 mg CAPSULAS DURAS,Dolor epigástrico,Úlceras pépticas,0.5466488599777222,rechazado
+133,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Malestar,malestar de las mamas,0.74,aceptado
+134,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Convulsión,Convulsiones,0.73,aceptado
+135,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Rigidez de articulaciones y músculos,Insuficiencia cardiaca,0.32237809896469116,rechazado
+136,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Pustulosis exantemática aguda generalizada (PEAG),pustulosis exantemática generalizada aguda (PEGA),0.87,aceptado
+137,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia renal aguda,lesión renal aguda,0.75,aceptado
+138,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hemorragia,Hemorragia cerebral,0.77,aceptado
+139,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Neuropatía sensorial periférica,neuropatía óptica,0.78,aceptado
+140,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Infecciones bacterianas,Infecciones respiratorias,0.75,aceptado
+141,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Neutrofilia ,Neuritis óptica,0.29534173011779785,rechazado
+142,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la creatinina sérica,Insuficiencia cardiaca,0.3963885009288788,rechazado
+143,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Edema palpebral,Edema orbital,0.8,aceptado
+144,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Trastornos en las uñasw,Trastornos en las uñas,0.87,aceptado
+145,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Escalofríos,galactorrea,0.36918312311172485,rechazado
+146,INACID 25 mg CAPSULAS DURAS,Reacciones ampollosas,Reacciones ampollosas incluyendo el síndrome de Stevens Johnson y necrolisis epidérmica tóxica,0.651919960975647,rechazado
+147,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Estomatitis,estomatitis/ulceraciones aftosas,0.74,aceptado
+148,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Reaciones alérgicas en la piel,Reacciones alérgicas en la piel,0.93,aceptado
+149,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Debilidad,Insuficiencia cardiaca,0.5203214287757874,rechazado
+150,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hipersecreción salivar,hipersecreción salival,0.92,aceptado
+151,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Suicidio,Suicidio completado,0.8,aceptado
+152,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Papiledema,Papiloedema,0.77,aceptado
+153,ATROVENT MONODOSIS 500 mcg/ 2ml SOLUCION PARA INHALACION POR NEBULIZADOR,Sequedad de garganta,sequedad de la garganta,0.98,aceptado
+154,ADIRO 100 MG COMPRIMIDOS GASTRORRESISTENTES EFG,Anemia hemorrágica,Anemia hemolítica,0.83,aceptado
+155,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la amilasa ,Aumento de la sed,0.6296496987342834,rechazado
+156,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento del BUN,Incremento de BUN,0.96,aceptado
+157,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sequedad de piel,piel seca,0.40921100974082947,rechazado
+158,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Angioedema intestinal,angioedema,0.83,aceptado
+159,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,"daño hepático hepatocelular, colestásico o mixto",daño hepático hepatocelular,0.79,aceptado
+160,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Alteraciones del sueño,Alteraciones del sueño/insomnio,0.93,aceptado
+161,"SYMBICORT 160 MICROGRAMOS/4,5 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION",taquicardia supraventricular,Taquicardia,0.84,aceptado
+162,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Descenso de hematocrito,descensos en hemoglobina,0.79,aceptado
+163,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la fosfatasa alcalina sérica,Insuficiencia cardiaca,0.31770455837249756,rechazado
+164,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Pirexia,Insuficiencia cardiaca,0.2331911325454712,rechazado
+165,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Necrólisis epidérmic tóxica,necrólisis epidérmica tóxica,0.97,aceptado
+166,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Ictericia ocular,ictericia,0.89,aceptado
+167,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento o disminucipon del recuento de leucocitos,Aumento de la sed,0.49013182520866394,rechazado
+168,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Pérdida de la audición,Pérdida de audición,0.98,aceptado
+169,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Vascultis por hipersensibilidad,Reacciones vesiculares incluyendo el síndrome de Stevens Johnson y necrólisis epidérmica tóxica,0.5112152099609375,rechazado
+170,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Nefritis intersticial,nefritis tubulointersticial,0.92,aceptado
+171,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Ictericia,ictericia ocular,0.89,aceptado
+172,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Edemay,Edema,0.393650621175766,rechazado
+173,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Pérdida de peso,Hemorragia gastrointestinal,0.36542487144470215,rechazado
+174,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hemorragia gastrointestinal,Hemorragia,0.81,aceptado
+175,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Debilidad muscular,debilidad muscular y calambres,0.81,aceptado
+176,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Debilidad muscular,Insuficiencia cardiaca,0.4987016022205353,rechazado
+177,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Potasio anormal en sangre,potasio en sangre anormal,0.97,aceptado
+178,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Cefalea,dolor de cabeza,0.5289607048034668,rechazado
+179,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dermatitis,Hemorragia gastrointestinal,0.25326287746429443,rechazado
+180,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Fatiga,Insuficiencia cardiaca,0.4098359942436218,rechazado
+181,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Colitisr,Colitis,0.88,aceptado
+182,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento de la ALT,Aumento de la sed,0.5340819954872131,rechazado
+183,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Caídas,galactorrea,0.37007594108581543,rechazado
+184,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento de la AST,Aumento de la sed,0.5066272020339966,rechazado
+185,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Rotura de tendón,Rotura de tendón (p. ej. tendón de Aquiles),0.86,aceptado
+186,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la glucemia no basal,Aumento de la sed,0.5942724347114563,rechazado
+187,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Hipotermia,rubor,0.4232069253921509,rechazado
+188,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Trastornos de la conducción,trastornos en la conducción,0.97,aceptado
+189,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hiperihidrosis,Hiperhidrosis,0.91,aceptado
+190,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,necrosis tumoral,Hemorragia gastrointestinal,0.38888365030288696,rechazado
+191,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Neumonitis alérgica,Neumonía alérgica,0.84,aceptado
+192,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Recuento elevado de eosinófilos,recuento de eosinófilos aumentado,0.95,aceptado
+193,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Escalofríos,Insuficiencia cardiaca,0.2582578659057617,rechazado
+194,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Necrólisis epidérmica tóxica,Reacciones vesiculares incluyendo el síndrome de Stevens Johnson y necrólisis epidérmica tóxica,0.6549923419952393,rechazado
+195,"SYMBICORT 160 MICROGRAMOS/4,5 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION",Alteraciones del comportamiento,Alteraciones del comportamiento (principalmente en niños),0.81,aceptado
+196,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hemorragia rectal,Hemorragia tumoral,0.74,aceptado
+197,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento o disminucipón del cloruro,Aumento de la sed,0.586239218711853,rechazado
+198,ADEMPAS 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA,Epixtasis,Epistaxis,0.36872661113739014,rechazado
+199,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Arritmia ventricular,Arritmia ventricular y torsade de pointes,0.75,aceptado
+200,SYMBICORT FORTE TURBUHALER 320 microgramos/9 microgramos/INHALACION POLVO PARA INHALACION,alteraciones del comportamiento,Alteraciones del comportamiento (principalmente en niños),0.81,aceptado
+201,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Gatritis,Gastritis,0.5649248361587524,rechazado
+202,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Descenso de hemoglobina,descensos en hematocrito,0.78,aceptado
+203,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Necrolisis epidérmica tóxica (NET),necrólisis epidérmica tóxica,0.97,aceptado
+204,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Edema facial,congestión pulmonar,0.3268432319164276,rechazado
+205,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Dolor de cabeza,dolores de cabeza,0.88,aceptado
+206,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Rigidéz de las articulaciones,inflamación de las articulaciones,0.75,aceptado
+207,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,neumonía eosinofílica,eosinofilia,0.6056345701217651,rechazado
+208,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dolor,Shock anafiláctico,0.3323175311088562,rechazado
+209,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Trombocitopenia,Trombocitemia,0.82,aceptado
+210,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Disminución del nivel de consciencia,pérdida de la consciencia,0.72,aceptado
+211,ADIRO 100 MG COMPRIMIDOS GASTRORRESISTENTES EFG,Sobredosis,Insuficiencia renal,0.39751455187797546,rechazado
+212,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Sedación,sedación/somnolencia,0.82,aceptado
+213,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hipoestesia,Hiperestesia,0.84,aceptado
+214,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hipoglucemia,Hemorragia gastrointestinal,0.39321213960647583,rechazado
+215,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la lipasa,Aumento de la sed,0.6092497110366821,rechazado
+216,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Prolongación del QT,intervalo QT de electrocardiografía prolongado,0.74,aceptado
+217,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Trastorno del sueño,trastornos del sueño,0.93,aceptado
+218,INACID 25 mg CAPSULAS DURAS,Necrólisis epidérmica tóxica,Reacciones ampollosas incluyendo el síndrome de Stevens Johnson y necrolisis epidérmica tóxica,0.6628727912902832,rechazado
+219,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia hepática,Insuficiencia cardiaca,0.6932839751243591,rechazado
+220,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,estado confusion,Estado confusional,0.6460838913917542,rechazado
+221,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Prolongación del QT,prolongación del QTc,0.9,aceptado
+222,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,nerviosismo,Nerviosismo/irritabilidad,0.89,aceptado
+223,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hiperbilirrubinemia,bilirrubina en sangre aumentada,0.6209883689880371,rechazado
+224,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Convulsión,Convulsiones,0.73,aceptado
+225,INACID 25 mg CAPSULAS DURAS,Dolor orbitario y periorbitario,Dolor orbitario y peri-orbitario,0.96,aceptado
+226,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución del sodio,Aumento de la sed,0.5796698331832886,rechazado
+227,INACID 25 mg CAPSULAS DURAS,Alteraciones retinianas incluidas alteraciones de la mácula,Alteraciones retinianas incluidas las alteraciones en la mácula,0.99,aceptado
+228,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Convulsión,Convulsiones,0.73,aceptado
+229,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Estomatitiso,Estomatitis,0.8,aceptado
+230,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Amilasa elevadaz,Amilasa elevada,0.81,aceptado
+231,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Trombosis,Hemorragia gastrointestinal,0.4330160915851593,rechazado
+232,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Torsade de pointes,Shock anafilactoide,0.4050379991531372,rechazado
+233,INACID 25 mg CAPSULAS DURAS,Perforación de lesiones pre-existentes en el colon sigmoide,"Perforación de lesiones pre-existentes en el colon sigmoide (divertículo, carcinoma)",0.9,aceptado
+234,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Alteraciones de la atención/concentración,Alteraciones de atención/concentración,0.99,aceptado
+235,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Bicarbonato disminuido en sangre,bicarbonato en sangre disminuido,0.95,aceptado
+236,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Neuropatía óptica,Neuropatía periférica,0.78,aceptado
+237,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,coordinación anorma,Coordinación anormal/ataxia,0.73,aceptado
+238,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hipoglucemia,Hipoglucemia particularmente en pacientes diabéticos,0.77,aceptado
+239,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución de las proteínas totales,Aumento de la sed,0.4325317144393921,rechazado
+240,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Trombocitemia,Trombocitopenia,0.82,aceptado
+241,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Anemia aplásica,"Insuficiencia de la médula ósea, incluyendo anemia aplásica",0.72,aceptado
+242,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Anorexia,apetito disminuido,0.4597546458244324,rechazado
+243,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Malestar general,malestar,0.8,aceptado
+244,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Anasarca,Insuficiencia cardiaca,0.16617289185523987,rechazado
+245,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,artralgia ,Hemorragia gastrointestinal,0.29270273447036743,rechazado
+246,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Pirexia,fatiga,0.3094403147697449,rechazado
+247,SYMBICORT FORTE TURBUHALER 320 microgramos/9 microgramos/INHALACION POLVO PARA INHALACION,Cataratas y glaucoma,Cataratas,0.6993192434310913,rechazado
+248,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sindrome de secreción inadecuada de la hormona antidiurética,Síndrome de secreción inadecuada de hormona antidiurética (SIADH),0.9,aceptado
+249,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,necrosis de cadera,Insuficiencia cardiaca,0.4178672432899475,rechazado
+250,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Infección fúngica,infección por hongos,0.8,aceptado
+251,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dolor en los pezones,Insuficiencia cardiaca,0.27267563343048096,rechazado
+252,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Candidiasis,infección por cándida,0.73,aceptado
+253,"BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",Abuso,Abuso del medicamento,0.708814263343811,rechazado
+254,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Ictericia,Shock anafiláctico,0.24161578714847565,rechazado
+255,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Síndrome de secreción inapropiada de hormona antidiurética,Síndrome de secreción inapropiada de hormona antidiurética (SIADH),0.9,aceptado
+256,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Obstrucción intestinal,Obstrucción ilíaca/intestinal,0.86,aceptado
+257,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento o disminución del recuento de plaquetas,Aumento de la sed,0.46134358644485474,rechazado
+258,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Isquemia de miocardiok,Infarto de miocardio,0.73,aceptado
+259,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dermatitis ampollosa,Reacciones vesiculares incluyendo el síndrome de Stevens Johnson y necrólisis epidérmica tóxica,0.35032355785369873,rechazado
+260,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sed aumentada,Aumento de la sed,0.5931320190429688,rechazado
+261,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Menstruación irregular ,Hemorragia gastrointestinal,0.44567710161209106,rechazado
+262,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dolor renal,Hemorragia gastrointestinal,0.37810060381889343,rechazado
+263,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,hipersensibilidad,Hipersensibilidad (incluyendo angioedema y anafilaxis),0.79,aceptado
+264,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hipopigmentación de la piel,Hiperpigmentación de la piel,0.91,aceptado
+265,METASEDIN 30 mg COMPRIMIDOS,Trombocitopenia reversible en pacientes dependientes de opioides con hepatitis crónica,Trombocitopenia reversible,0.709666907787323,rechazado
+266,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Aumento de la gamma-glutamiltransferasa,aumento de las transaminasas,0.76,aceptado
+267,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Reacción medicamentosa con eosinofilia y síntomas sistémicos (DRESS),reacción a fármacos con eosinofilia y síntomas sistémicos (DRESS),0.95,aceptado
+268,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Síndrome de Stevens - Johnson (SSJ),síndrome de Steven Johnson,0.86,aceptado
+269,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Síndrome de Stevens - Johnson (SSJ),síndrome de Stevens-Johnson,0.93,aceptado
+270,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Prolongación del intervalo QT,Prolongación del intervalo QT en el electrocardiograma,0.9,aceptado
+271,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Sensación de frío,sensación de frío o entumecimiento en las extremidades,0.84,aceptado
+272,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Metrorragia,hemorragia intermenstrual,0.5722898244857788,rechazado
+273,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Edema de escroto,Hemorragia gastrointestinal,0.35145947337150574,rechazado
+274,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,"Aumento de las enzimas hepáticas (AST, ALT)","aumento de las enzimas hepáticas (ALAT, ASAT)",0.88,aceptado
+275,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Bicarbonato elevado,bicarbonato en sangre aumentado,0.82,aceptado
+276,ATROVENT MONODOSIS 500 mcg/ 2ml SOLUCION PARA INHALACION POR NEBULIZADOR,Haalos visuales,halos visuales,0.6674565672874451,rechazado
+277,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento del sodio,Aumento de la sed,0.714424192905426,rechazado
+278,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Perforación gastrointestinalq,Perforación gastrointestinal,0.93,aceptado
+279,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Enterocolitis pseudomembranosa,Shock anafiláctico,0.21900196373462677,rechazado
+280,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento del recuento de reticulocitos,Aumento de la sed,0.5136188864707947,rechazado
+281,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Síncopes,síncope,0.6096605062484741,rechazado
+282,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución del recuento de hematíes,Aumento de la sed,0.39956173300743103,rechazado
+283,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,cambios de humor,Inestabilidad emocional/cambios de humor,0.78,aceptado
+284,METASEDIN 30 mg COMPRIMIDOS,Aumenro de la presión intracraneal,Aumento de la presión intracranial,0.85,aceptado
+285,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Temblor,temblores,0.6291864514350891,rechazado
+286,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Linfopenia,Insuficiencia hepática,0.41077691316604614,rechazado
+287,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dolor ocular,Irritación ocular,0.72,aceptado
+288,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Hinchazón de articulaciones,Insuficiencia cardiaca,0.29468607902526855,rechazado
+289,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de frecuencia urinaria,Insuficiencia cardiaca,0.34365078806877136,rechazado
+290,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento cloruro,cloruro en sangre aumentado,0.6990258693695068,rechazado
+291,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Plaquetas aumentadas,recuento plaquetario aumentado,0.82,aceptado
+292,"BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",Depresión,Depresión respiratoria,0.77,aceptado
+293,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Reacción cutáneav,Reacción cutánea,0.92,aceptado
+294,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Malestar torácico,congestión pulmonar,0.35913971066474915,rechazado
+295,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Alucinación,alucinaciones,0.89,aceptado
+296,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disminución del hematocrito,Aumento de la sed,0.4658295512199402,rechazado
+297,DOGMATIL 50 mg/ml SOLUCION INYECTABLE,sedación,sedación o somnolencia,0.82,aceptado
+298,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Aumento de las mamas,congestión pulmonar,0.32946836948394775,rechazado
+299,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hipertiroidismo,Hipotiroidismo,0.89,aceptado
+300,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Colitis asociada a antibióticos,Colitis asociada a antibióticos incluida colitis pseudomembranosa,0.88,aceptado
+301,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Taquicardia ventricular,Taquicardia ventricular que puede resultar en parada cardiaca,0.8,aceptado
+302,METASEDIN 30 mg COMPRIMIDOS,Parada cardíaca,Parada respiratoria,0.72,aceptado
+303,INACID 25 mg CAPSULAS DURAS,Trastornos psicológicos (despersonalización),Trastornos psicológicos (como despersonalización),0.95,aceptado
+304,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Menorragia,Hemorragia gastrointestinal,0.6472191214561462,rechazado
+305,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Secreción vaginal,anorgasmia,0.3174512982368469,rechazado
+306,METASEDIN 30 mg COMPRIMIDOS,Niveles elevados de prolactina con administración a largo plazo,Niveles elevados de prolactina,0.87,aceptado
+307,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Dismninución de la presión sanguínea,Disminución de la presión sanguínea,0.9,aceptado
+308,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disfunción sexual,Insuficiencia cardiaca,0.48461467027664185,rechazado
+309,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Pérdida de la consciencia,disminución del nivel de consciencia,0.72,aceptado
+310,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,eccema,Dermatitis/eccema/erupción,0.76,aceptado
+311,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Irritación ocular,Dolor ocular,0.72,aceptado
+312,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Edema,isquemia,0.3283371925354004,rechazado
+313,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento o disminución del bicarbonato,Aumento de la sed,0.5950103998184204,rechazado
+314,INACID 25 mg CAPSULAS DURAS,Aumento de las mamas,"Cambios en las mamas incluidas aumento de las mamas, sensibilidad, ginecomastia",0.75,aceptado
+315,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Debilidad muscular,"Debilidad muscular, que puede ser especialmente importante en pacientes con miastenia gravis",0.78,aceptado
+316,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,dolor óseo,Insuficiencia cardiaca,0.3345300555229187,rechazado
+317,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sequedad de boca,boca seca,0.72,aceptado
+318,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Complicaciones post-intervención,complicación postintervención,0.84,aceptado
+319,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Neuropatía periférica,Neuritis óptica,0.5483925342559814,rechazado
+320,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento de la fosfatasa alcalina,"Incremento de la AST, ALT y fosfatasa alcalina",0.92,aceptado
+321,INACID 25 mg CAPSULAS DURAS,Convulsión,Convulsiones,0.73,aceptado
+322,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,quiste de ovario hemorrágico,Hemorragia gastrointestinal,0.5291949510574341,rechazado
+323,BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG,Insuficiencia cardiaca descompensada,empeoramiento de la insuficiencia cardiaca,0.8,aceptado
+324,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Edema orbital,Edema palpebral,0.8,aceptado
+325,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Rabdomiólisis,Rabdomiólisis y aumento de creatinfosfoquinasa sanguínea,0.5785166025161743,rechazado
+326,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Elevación de la creatinina sérica,creatinina sérica elevada,0.81,aceptado
+327,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Necrosis avascular,Insuficiencia cardiaca,0.35189110040664673,rechazado
+328,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Discinesia tardía,isquemia,0.3451351523399353,rechazado
+329,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Angioedema ,Angiodema,0.73,aceptado
+330,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Parosmia,Parosmia incluyendo anosmia,0.79,aceptado
+331,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Edema facial,edema de cara,0.85,aceptado
+332,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento o disminución del potasio,Aumento de la sed,0.5694762468338013,rechazado
+333,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Pancitopenia (especialmente en pacientes con disfunción renal),pancitopenia,0.75,aceptado
+334,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Malestar de las mamas,galactorrea,0.38284868001937866,rechazado
+335,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Pseudoporfiria,Hemorragia gastrointestinal,0.28558382391929626,rechazado
+336,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Tromboflebitis,Gastritis,0.3248871862888336,rechazado
+337,MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA,Convulsión,Convulsiones,0.73,aceptado
+338,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hemorragia tumoral,Hemorragias,0.75,aceptado
+339,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hipotiroidismo,Hipertiroidismo,0.89,aceptado
+340,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Infección del tracto respiratorio,infección del tracto respiratorio superior,0.87,aceptado
+341,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Agranulocitosis,neutropenia/agranulocitosis,0.77,aceptado
+342,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Cambio de color de la pielt,Cambio de coloración del pelo,0.6972546577453613,rechazado
+343,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Aumento de la temperatura corporal,rubor,0.37626898288726807,rechazado
+344,"BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",Depresión respiratoria,Depresión,0.77,aceptado
+345,METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG,Somnolencia,alucinaciones,0.4687630534172058,rechazado
+346,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hemorragia gastrointestinal,Hemorragia peritoneal,0.76,aceptado
+347,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento del tamaño de las mamas,Insuficiencia cardiaca,0.2753771245479584,rechazado
+348,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Malestar general,malestar,0.8,aceptado
+349,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la creatinfosfoquinasa sérica,Insuficiencia cardiaca,0.38036471605300903,rechazado
+350,METASEDIN 30 mg COMPRIMIDOS,Parada respiratoria,Parada cardíaca,0.72,aceptado
+351,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Infecciones víricasa,Infecciones víricas,0.97,aceptado
+352,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Agranulositosis,Agranulocitosis,0.81,aceptado
+353,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la lactatodeshidrogenasa sérica,Insuficiencia cardiaca,0.340622216463089,rechazado
+354,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Aumento de la alanina aminotransferasa,Aumento de la aspartato aminotransferasa,0.81,aceptado
+355,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Ulceraciones aftosas,ictericia,0.39747852087020874,rechazado
+356,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Reacciones psicóticas,"Reacciones psicóticas (con p. ej. alucinaciones, paranoia)",0.82,aceptado
+357,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia renal aguda,Insuficiencia renal aguda (p.ej. debido a nefritis intersticial),0.85,aceptado
+358,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia hepática aguda fulminante,Shock anafiláctico,0.4112599790096283,rechazado
+359,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Ictericia colestásica,ictericia colestática,0.84,aceptado
+360,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Poliaquiuria,polaquiuria,0.76,aceptado
+361,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Neutropenia,anemia hemolítica,0.42626267671585083,rechazado
+362,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Colitis pseudomembranosa,Gastritis,0.4091697037220001,rechazado
+363,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Insuficiencia hepática,Insuficiencia renal,0.77,aceptado
+364,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Angioedema,angioedema intestinal,0.83,aceptado
+365,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Convulsión,crisis,0.42374515533447266,rechazado
+366,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Eczema,eccema,0.88,aceptado
+367,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Herpes simplex,Herpes zoster,0.73,aceptado
+368,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Malestar,Insuficiencia cardiaca,0.16113650798797607,rechazado
+369,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Prolongación del intérvalo QT,prolongación del intervalo QT en el electrocardiograma,0.9,aceptado
+370,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Disfunción eréctil,Insuficiencia cardiaca,0.524551272392273,rechazado
+371,ADIRO 100 MG COMPRIMIDOS GASTRORRESISTENTES EFG,Enfermedad respiratoria exacerbada por ácido acetilsalicílico (EREA),Enfermedad respiratoria exacerbada por ácido acetilsalicílico,0.93,aceptado
+372,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Poliuria,polaquiuria,0.73,aceptado
+373,"SYMBICORT 160 MICROGRAMOS/4,5 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION",Cataratas y glaucoma,Cataratas,0.6993192434310913,rechazado
+374,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Hiperestesia,Hipoestesia,0.84,aceptado
+375,CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG,Elevación de la bilirrubina,elevaciones de la bilirrubina,0.95,aceptado
+376,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Trastorno o cambio del color de la lengua,Trastornos o cambio de color de la lengua,0.96,aceptado
+377,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sordera,hipoacusia,0.3606817126274109,rechazado
+378,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Giro de los ojos,giros de los ojos,0.86,aceptado
+379,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Aumento de la creatinquinasa,Incremento de creatinina,0.82,aceptado
+380,METASEDIN 30 mg COMPRIMIDOS,Ammenorrea,Amenorrea,0.72,aceptado
+381,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Náuseas,náusea,0.95,aceptado
+382,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Rigidez,Insuficiencia cardiaca,0.3027641475200653,rechazado
+383,ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG,Torsade de pointes,torsades de pointes,0.96,aceptado
+384,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia renal aguda,Insuficiencia respiratoria aguda,0.73,aceptado
+385,"BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",Dependencia ,Dependencia al medicamento,0.73,aceptado
+386,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Eosinofilia,Neuritis óptica,0.35533279180526733,rechazado
+387,INACID 25 mg CAPSULAS DURAS,Fallo renal,Insuficiencia renal incluido fallo renal,0.74,aceptado
+388,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Sodio anormal,sodio en sangre anormal,0.85,aceptado
+389,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,miopatía,Insuficiencia cardiaca,0.3430556058883667,rechazado
+390,AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Incremento de creatitina en sangre,creatinina en sangre aumentada,0.79,aceptado
+391,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Pancitopenia,Fallo multiorgánico,0.39222022891044617,rechazado
+392,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,agranulocitosis,Rabdomiólisis y aumento de creatinfosfoquinasa sanguínea,0.462912380695343,rechazado
+393,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Dolor torácico,congestión pulmonar,0.42826858162879944,rechazado
+394,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,embolismo,Trombosis/embolismo,0.72,aceptado
+395,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Cambio de coloración del pelo,Cambio de color de la piel,0.76,aceptado
+396,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Deficiencia auditiva,Pérdida de audición,0.72,aceptado
+397,INACID 25 mg CAPSULAS DURAS,Ginecomastia,Dispepsia,0.3615263104438782,rechazado
+398,LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Astenia,Astenia/fatiga,0.82,aceptado
+399,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Anosmia,Shock anafiláctico,0.14899992942810059,rechazado
+400,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia de la médula ósea,Shock anafiláctico,0.3204796314239502,rechazado
+401,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Secreción mamaria,sin respuesta a estímulos,0.3097447156906128,rechazado
+402,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Dolor en el pecho,Insuficiencia cardiaca,0.40472620725631714,rechazado
+403,LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Trastornos del tendón incluyendo tendinitis,Trastornos del tendón incluyendo tendinitis (p. ej. tendón de Aquiles),0.88,aceptado
+404,INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA,Congestión de las mamas,congestión pulmonar,0.618503987789154,rechazado
+405,LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG,Reacciones de hipersensibilidad y anafilácticas/anafilactoides,Reacciones de hipersensibilidad,0.85,aceptado
+406,IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Insuficiencia renal crónica,Insuficiencia cardiaca,0.6546621322631836,rechazado
+407,LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,Síndrome serotoninérico,Síndrome serotoninérgico,0.86,aceptado
+408,"SYMBICORT 160 MICROGRAMOS/4,5 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION",Taquicardia,Taquicardia supraventricular,0.84,aceptado
+409,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Leucopenia,Hemorragia gastrointestinal,0.32722386717796326,rechazado
+410,"Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",Colecistitiss,Colecistitis,0.86,aceptado

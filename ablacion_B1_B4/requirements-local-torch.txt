@@ -1,0 +1,27 @@
+# Añadido OPCIONAL al entorno local para usar el matcher SapBERT en el iMac.
+#
+# Instalar DESPUÉS de requirements-local.txt y solo si no quieres evaluar en
+# emet. Todas las versiones están fijadas porque en un iMac Intel la cadena de
+# compatibilidad es rígida y basta un eslabón suelto para romperla:
+#
+#   PyTorch no publica ruedas x86_64 para macOS por encima de 2.2.2
+#     -> torch==2.2.2
+#   torch 2.2.2 está compilado contra NumPy 1.x; con NumPy 2 falla al
+#   inicializar («Failed to initialize NumPy: _ARRAY_API not found»)
+#     -> numpy<2  y  scipy<1.14
+#   transformers >= 4.46 exige torch >= 2.5 y desactiva PyTorch si no lo
+#   encuentra; entonces sentence-transformers 5.x revienta con
+#   «NameError: name 'nn' is not defined»
+#     -> transformers==4.40.2  y  sentence-transformers==2.7.0
+#   sentence-transformers 2.7 usa la API antigua de huggingface_hub
+#     -> huggingface_hub<0.26
+#
+# Si pip propone mover cualquiera de estas versiones, algo se ha desalineado:
+# mejor recrear el entorno que dejarlo a medias.
+
+numpy==1.26.4
+scipy==1.13.1
+torch==2.2.2
+transformers==4.40.2
+huggingface_hub==0.23.5
+sentence-transformers==2.7.0

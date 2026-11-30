@@ -1,0 +1,2414 @@
+{
+ "metricas_globales": {
+  "micro": {
+   "reaccion": {
+    "TP": 1668,
+    "FP": 265,
+    "FN": 266,
+    "Precision": 0.8629,
+    "Recall": 0.8625,
+    "F1": 0.8627
+   },
+   "sistema_individual": {
+    "TP": 1577,
+    "FP": 356,
+    "FN": 357,
+    "Precision": 0.8158,
+    "Recall": 0.8154,
+    "F1": 0.8156
+   },
+   "frecuencia_individual": {
+    "TP": 1520,
+    "FP": 413,
+    "FN": 414,
+    "Precision": 0.7863,
+    "Recall": 0.7859,
+    "F1": 0.7861
+   },
+   "pa_individual": {
+    "TP": 1137,
+    "FP": 796,
+    "FN": 797,
+    "Precision": 0.5882,
+    "Recall": 0.5879,
+    "F1": 0.5881
+   },
+   "reaccion+sistema": {
+    "TP": 1577,
+    "FP": 356,
+    "FN": 357,
+    "Precision": 0.8158,
+    "Recall": 0.8154,
+    "F1": 0.8156
+   },
+   "reaccion+frecuencia": {
+    "TP": 1520,
+    "FP": 413,
+    "FN": 414,
+    "Precision": 0.7863,
+    "Recall": 0.7859,
+    "F1": 0.7861
+   },
+   "reaccion+sistema+frecuencia": {
+    "TP": 1441,
+    "FP": 492,
+    "FN": 493,
+    "Precision": 0.7455,
+    "Recall": 0.7451,
+    "F1": 0.7453
+   },
+   "reaccion+sistema+frecuencia+pa": {
+    "TP": 991,
+    "FP": 942,
+    "FN": 943,
+    "Precision": 0.5127,
+    "Recall": 0.5124,
+    "F1": 0.5125
+   }
+  },
+  "macro": {
+   "reaccion": {
+    "Precision": 0.8531,
+    "Recall": 0.8847,
+    "F1": 0.8643
+   },
+   "sistema_individual": {
+    "Precision": 0.8064,
+    "Recall": 0.8341,
+    "F1": 0.8159
+   },
+   "frecuencia_individual": {
+    "Precision": 0.7743,
+    "Recall": 0.7988,
+    "F1": 0.7827
+   },
+   "pa_individual": {
+    "Precision": 0.5016,
+    "Recall": 0.4985,
+    "F1": 0.4968
+   },
+   "reaccion+sistema": {
+    "Precision": 0.8064,
+    "Recall": 0.8341,
+    "F1": 0.8159
+   },
+   "reaccion+frecuencia": {
+    "Precision": 0.7743,
+    "Recall": 0.7988,
+    "F1": 0.7827
+   },
+   "reaccion+sistema+frecuencia": {
+    "Precision": 0.7391,
+    "Recall": 0.7614,
+    "F1": 0.7465
+   },
+   "reaccion+sistema+frecuencia+pa": {
+    "Precision": 0.4509,
+    "Recall": 0.4493,
+    "F1": 0.4473
+   }
+  },
+  "condicional": {
+   "sistema_dado_reaccion": {
+    "micro_precision_condicional": 0.9454,
+    "macro_precision_condicional": 0.9422,
+    "n_matcheadas": 1668,
+    "tp_total": 1577
+   },
+   "frecuencia_dado_reaccion": {
+    "micro_precision_condicional": 0.9113,
+    "macro_precision_condicional": 0.8978,
+    "n_matcheadas": 1668,
+    "tp_total": 1520
+   },
+   "pa_dado_reaccion": {
+    "micro_precision_condicional": 0.6817,
+    "macro_precision_condicional": 0.5769,
+    "n_matcheadas": 1668,
+    "tp_total": 1137
+   }
+  }
+ },
+ "por_medicamento": [
+  {
+   "codigo": "06960",
+   "medicamento": "SULFADIAZINA REIG JOFRE 500 MG COMPRIMIDOS",
+   "n_gt": 40,
+   "n_pred": 41,
+   "metricas": {
+    "reaccion": {
+     "TP": 39,
+     "FP": 2,
+     "FN": 1,
+     "Precision": 0.9512,
+     "Recall": 0.975,
+     "F1": 0.963
+    },
+    "sistema_individual": {
+     "TP": 36,
+     "FP": 5,
+     "FN": 4,
+     "Precision": 0.878,
+     "Recall": 0.9,
+     "F1": 0.8889
+    },
+    "frecuencia_individual": {
+     "TP": 38,
+     "FP": 3,
+     "FN": 2,
+     "Precision": 0.9268,
+     "Recall": 0.95,
+     "F1": 0.9383
+    },
+    "pa_individual": {
+     "TP": 39,
+     "FP": 2,
+     "FN": 1,
+     "Precision": 0.9512,
+     "Recall": 0.975,
+     "F1": 0.963
+    },
+    "reaccion+sistema": {
+     "TP": 36,
+     "FP": 5,
+     "FN": 4,
+     "Precision": 0.878,
+     "Recall": 0.9,
+     "F1": 0.8889
+    },
+    "reaccion+frecuencia": {
+     "TP": 38,
+     "FP": 3,
+     "FN": 2,
+     "Precision": 0.9268,
+     "Recall": 0.95,
+     "F1": 0.9383
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 36,
+     "FP": 5,
+     "FN": 4,
+     "Precision": 0.878,
+     "Recall": 0.9,
+     "F1": 0.8889
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 36,
+     "FP": 5,
+     "FN": 4,
+     "Precision": 0.878,
+     "Recall": 0.9,
+     "F1": 0.8889
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9231,
+     "n_matcheadas": 39,
+     "tp_campo": 36
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9744,
+     "n_matcheadas": 39,
+     "tp_campo": 38
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 39,
+     "tp_campo": 39
+    }
+   }
+  },
+  {
+   "codigo": "23622",
+   "medicamento": "Sulmetin simple 150 mg/ml solución inyectable y para perfusión",
+   "n_gt": 22,
+   "n_pred": 27,
+   "metricas": {
+    "reaccion": {
+     "TP": 18,
+     "FP": 9,
+     "FN": 4,
+     "Precision": 0.6667,
+     "Recall": 0.8182,
+     "F1": 0.7347
+    },
+    "sistema_individual": {
+     "TP": 12,
+     "FP": 15,
+     "FN": 10,
+     "Precision": 0.4444,
+     "Recall": 0.5455,
+     "F1": 0.4898
+    },
+    "frecuencia_individual": {
+     "TP": 0,
+     "FP": 27,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 27,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 12,
+     "FP": 15,
+     "FN": 10,
+     "Precision": 0.4444,
+     "Recall": 0.5455,
+     "F1": 0.4898
+    },
+    "reaccion+frecuencia": {
+     "TP": 0,
+     "FP": 27,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 0,
+     "FP": 27,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 27,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.6667,
+     "n_matcheadas": 18,
+     "tp_campo": 12
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 18,
+     "tp_campo": 0
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 18,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "39411",
+   "medicamento": "SYNALAR GAMMA 0,01% crema 60 g",
+   "n_gt": 19,
+   "n_pred": 19,
+   "metricas": {
+    "reaccion": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "Precision": 1.0,
+     "Recall": 1.0,
+     "F1": 1.0
+    },
+    "sistema_individual": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "Precision": 1.0,
+     "Recall": 1.0,
+     "F1": 1.0
+    },
+    "frecuencia_individual": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "Precision": 1.0,
+     "Recall": 1.0,
+     "F1": 1.0
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 19,
+     "FN": 19,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "Precision": 1.0,
+     "Recall": 1.0,
+     "F1": 1.0
+    },
+    "reaccion+frecuencia": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "Precision": 1.0,
+     "Recall": 1.0,
+     "F1": 1.0
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 19,
+     "FP": 0,
+     "FN": 0,
+     "Precision": 1.0,
+     "Recall": 1.0,
+     "F1": 1.0
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 19,
+     "FN": 19,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 19,
+     "tp_campo": 19
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 19,
+     "tp_campo": 19
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 19,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "40537",
+   "medicamento": "INACID 25 mg CAPSULAS DURAS",
+   "n_gt": 100,
+   "n_pred": 105,
+   "metricas": {
+    "reaccion": {
+     "TP": 90,
+     "FP": 15,
+     "FN": 10,
+     "Precision": 0.8571,
+     "Recall": 0.9,
+     "F1": 0.878
+    },
+    "sistema_individual": {
+     "TP": 83,
+     "FP": 22,
+     "FN": 17,
+     "Precision": 0.7905,
+     "Recall": 0.83,
+     "F1": 0.8098
+    },
+    "frecuencia_individual": {
+     "TP": 73,
+     "FP": 32,
+     "FN": 27,
+     "Precision": 0.6952,
+     "Recall": 0.73,
+     "F1": 0.7122
+    },
+    "pa_individual": {
+     "TP": 90,
+     "FP": 15,
+     "FN": 10,
+     "Precision": 0.8571,
+     "Recall": 0.9,
+     "F1": 0.878
+    },
+    "reaccion+sistema": {
+     "TP": 83,
+     "FP": 22,
+     "FN": 17,
+     "Precision": 0.7905,
+     "Recall": 0.83,
+     "F1": 0.8098
+    },
+    "reaccion+frecuencia": {
+     "TP": 73,
+     "FP": 32,
+     "FN": 27,
+     "Precision": 0.6952,
+     "Recall": 0.73,
+     "F1": 0.7122
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 67,
+     "FP": 38,
+     "FN": 33,
+     "Precision": 0.6381,
+     "Recall": 0.67,
+     "F1": 0.6537
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 67,
+     "FP": 38,
+     "FN": 33,
+     "Precision": 0.6381,
+     "Recall": 0.67,
+     "F1": 0.6537
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9222,
+     "n_matcheadas": 90,
+     "tp_campo": 83
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.8111,
+     "n_matcheadas": 90,
+     "tp_campo": 73
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 90,
+     "tp_campo": 90
+    }
+   }
+  },
+  {
+   "codigo": "48557",
+   "medicamento": "DOGMATIL 50 mg/ml SOLUCION INYECTABLE",
+   "n_gt": 56,
+   "n_pred": 61,
+   "metricas": {
+    "reaccion": {
+     "TP": 52,
+     "FP": 9,
+     "FN": 4,
+     "Precision": 0.8525,
+     "Recall": 0.9286,
+     "F1": 0.8889
+    },
+    "sistema_individual": {
+     "TP": 49,
+     "FP": 12,
+     "FN": 7,
+     "Precision": 0.8033,
+     "Recall": 0.875,
+     "F1": 0.8376
+    },
+    "frecuencia_individual": {
+     "TP": 52,
+     "FP": 9,
+     "FN": 4,
+     "Precision": 0.8525,
+     "Recall": 0.9286,
+     "F1": 0.8889
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 61,
+     "FN": 56,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 49,
+     "FP": 12,
+     "FN": 7,
+     "Precision": 0.8033,
+     "Recall": 0.875,
+     "F1": 0.8376
+    },
+    "reaccion+frecuencia": {
+     "TP": 52,
+     "FP": 9,
+     "FN": 4,
+     "Precision": 0.8525,
+     "Recall": 0.9286,
+     "F1": 0.8889
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 49,
+     "FP": 12,
+     "FN": 7,
+     "Precision": 0.8033,
+     "Recall": 0.875,
+     "F1": 0.8376
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 61,
+     "FN": 56,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9423,
+     "n_matcheadas": 52,
+     "tp_campo": 49
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 52,
+     "tp_campo": 52
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 52,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "60724",
+   "medicamento": "MANIDON RETARD 180 mg COMPRIMIDOS DE LIBERACION PROLONGADA",
+   "n_gt": 52,
+   "n_pred": 64,
+   "metricas": {
+    "reaccion": {
+     "TP": 50,
+     "FP": 14,
+     "FN": 2,
+     "Precision": 0.7812,
+     "Recall": 0.9615,
+     "F1": 0.8621
+    },
+    "sistema_individual": {
+     "TP": 49,
+     "FP": 15,
+     "FN": 3,
+     "Precision": 0.7656,
+     "Recall": 0.9423,
+     "F1": 0.8448
+    },
+    "frecuencia_individual": {
+     "TP": 39,
+     "FP": 25,
+     "FN": 13,
+     "Precision": 0.6094,
+     "Recall": 0.75,
+     "F1": 0.6724
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 64,
+     "FN": 52,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 49,
+     "FP": 15,
+     "FN": 3,
+     "Precision": 0.7656,
+     "Recall": 0.9423,
+     "F1": 0.8448
+    },
+    "reaccion+frecuencia": {
+     "TP": 39,
+     "FP": 25,
+     "FN": 13,
+     "Precision": 0.6094,
+     "Recall": 0.75,
+     "F1": 0.6724
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 38,
+     "FP": 26,
+     "FN": 14,
+     "Precision": 0.5938,
+     "Recall": 0.7308,
+     "F1": 0.6552
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 64,
+     "FN": 52,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.98,
+     "n_matcheadas": 50,
+     "tp_campo": 49
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.78,
+     "n_matcheadas": 50,
+     "tp_campo": 39
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 50,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "61184",
+   "medicamento": "ATROVENT MONODOSIS 500 mcg/ 2ml SOLUCION PARA INHALACION POR NEBULIZADOR",
+   "n_gt": 37,
+   "n_pred": 45,
+   "metricas": {
+    "reaccion": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 2,
+     "Precision": 0.7778,
+     "Recall": 0.9459,
+     "F1": 0.8537
+    },
+    "sistema_individual": {
+     "TP": 34,
+     "FP": 11,
+     "FN": 3,
+     "Precision": 0.7556,
+     "Recall": 0.9189,
+     "F1": 0.8293
+    },
+    "frecuencia_individual": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 2,
+     "Precision": 0.7778,
+     "Recall": 0.9459,
+     "F1": 0.8537
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 45,
+     "FN": 37,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 34,
+     "FP": 11,
+     "FN": 3,
+     "Precision": 0.7556,
+     "Recall": 0.9189,
+     "F1": 0.8293
+    },
+    "reaccion+frecuencia": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 2,
+     "Precision": 0.7778,
+     "Recall": 0.9459,
+     "F1": 0.8537
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 34,
+     "FP": 11,
+     "FN": 3,
+     "Precision": 0.7556,
+     "Recall": 0.9189,
+     "F1": 0.8293
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 45,
+     "FN": 37,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9714,
+     "n_matcheadas": 35,
+     "tp_campo": 34
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 35,
+     "tp_campo": 35
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 35,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "62223",
+   "medicamento": "METRONIDAZOL NORMON 250 mg COMPRIMIDOS EFG",
+   "n_gt": 48,
+   "n_pred": 57,
+   "metricas": {
+    "reaccion": {
+     "TP": 43,
+     "FP": 14,
+     "FN": 5,
+     "Precision": 0.7544,
+     "Recall": 0.8958,
+     "F1": 0.819
+    },
+    "sistema_individual": {
+     "TP": 43,
+     "FP": 14,
+     "FN": 5,
+     "Precision": 0.7544,
+     "Recall": 0.8958,
+     "F1": 0.819
+    },
+    "frecuencia_individual": {
+     "TP": 25,
+     "FP": 32,
+     "FN": 23,
+     "Precision": 0.4386,
+     "Recall": 0.5208,
+     "F1": 0.4762
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 57,
+     "FN": 48,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 43,
+     "FP": 14,
+     "FN": 5,
+     "Precision": 0.7544,
+     "Recall": 0.8958,
+     "F1": 0.819
+    },
+    "reaccion+frecuencia": {
+     "TP": 25,
+     "FP": 32,
+     "FN": 23,
+     "Precision": 0.4386,
+     "Recall": 0.5208,
+     "F1": 0.4762
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 25,
+     "FP": 32,
+     "FN": 23,
+     "Precision": 0.4386,
+     "Recall": 0.5208,
+     "F1": 0.4762
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 57,
+     "FN": 48,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 43,
+     "tp_campo": 43
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.5814,
+     "n_matcheadas": 43,
+     "tp_campo": 25
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 43,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "62305",
+   "medicamento": "CAPTOPRIL CINFA 50 MG COMPRIMIDOS EFG",
+   "n_gt": 95,
+   "n_pred": 107,
+   "metricas": {
+    "reaccion": {
+     "TP": 85,
+     "FP": 22,
+     "FN": 10,
+     "Precision": 0.7944,
+     "Recall": 0.8947,
+     "F1": 0.8416
+    },
+    "sistema_individual": {
+     "TP": 71,
+     "FP": 36,
+     "FN": 24,
+     "Precision": 0.6636,
+     "Recall": 0.7474,
+     "F1": 0.703
+    },
+    "frecuencia_individual": {
+     "TP": 84,
+     "FP": 23,
+     "FN": 11,
+     "Precision": 0.785,
+     "Recall": 0.8842,
+     "F1": 0.8317
+    },
+    "pa_individual": {
+     "TP": 85,
+     "FP": 22,
+     "FN": 10,
+     "Precision": 0.7944,
+     "Recall": 0.8947,
+     "F1": 0.8416
+    },
+    "reaccion+sistema": {
+     "TP": 71,
+     "FP": 36,
+     "FN": 24,
+     "Precision": 0.6636,
+     "Recall": 0.7474,
+     "F1": 0.703
+    },
+    "reaccion+frecuencia": {
+     "TP": 84,
+     "FP": 23,
+     "FN": 11,
+     "Precision": 0.785,
+     "Recall": 0.8842,
+     "F1": 0.8317
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 71,
+     "FP": 36,
+     "FN": 24,
+     "Precision": 0.6636,
+     "Recall": 0.7474,
+     "F1": 0.703
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 71,
+     "FP": 36,
+     "FN": 24,
+     "Precision": 0.6636,
+     "Recall": 0.7474,
+     "F1": 0.703
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.8353,
+     "n_matcheadas": 85,
+     "tp_campo": 71
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9882,
+     "n_matcheadas": 85,
+     "tp_campo": 84
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 85,
+     "tp_campo": 85
+    }
+   }
+  },
+  {
+   "codigo": "62422",
+   "medicamento": "METASEDIN 30 mg COMPRIMIDOS",
+   "n_gt": 68,
+   "n_pred": 68,
+   "metricas": {
+    "reaccion": {
+     "TP": 64,
+     "FP": 4,
+     "FN": 4,
+     "Precision": 0.9412,
+     "Recall": 0.9412,
+     "F1": 0.9412
+    },
+    "sistema_individual": {
+     "TP": 58,
+     "FP": 10,
+     "FN": 10,
+     "Precision": 0.8529,
+     "Recall": 0.8529,
+     "F1": 0.8529
+    },
+    "frecuencia_individual": {
+     "TP": 61,
+     "FP": 7,
+     "FN": 7,
+     "Precision": 0.8971,
+     "Recall": 0.8971,
+     "F1": 0.8971
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 68,
+     "FN": 68,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 58,
+     "FP": 10,
+     "FN": 10,
+     "Precision": 0.8529,
+     "Recall": 0.8529,
+     "F1": 0.8529
+    },
+    "reaccion+frecuencia": {
+     "TP": 61,
+     "FP": 7,
+     "FN": 7,
+     "Precision": 0.8971,
+     "Recall": 0.8971,
+     "F1": 0.8971
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 55,
+     "FP": 13,
+     "FN": 13,
+     "Precision": 0.8088,
+     "Recall": 0.8088,
+     "F1": 0.8088
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 68,
+     "FN": 68,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9062,
+     "n_matcheadas": 64,
+     "tp_campo": 58
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9531,
+     "n_matcheadas": 64,
+     "tp_campo": 61
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 64,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "62825",
+   "medicamento": "ADIRO 100 MG COMPRIMIDOS GASTRORRESISTENTES EFG",
+   "n_gt": 41,
+   "n_pred": 46,
+   "metricas": {
+    "reaccion": {
+     "TP": 39,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8478,
+     "Recall": 0.9512,
+     "F1": 0.8966
+    },
+    "sistema_individual": {
+     "TP": 36,
+     "FP": 10,
+     "FN": 5,
+     "Precision": 0.7826,
+     "Recall": 0.878,
+     "F1": 0.8276
+    },
+    "frecuencia_individual": {
+     "TP": 39,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8478,
+     "Recall": 0.9512,
+     "F1": 0.8966
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 46,
+     "FN": 41,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 36,
+     "FP": 10,
+     "FN": 5,
+     "Precision": 0.7826,
+     "Recall": 0.878,
+     "F1": 0.8276
+    },
+    "reaccion+frecuencia": {
+     "TP": 39,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8478,
+     "Recall": 0.9512,
+     "F1": 0.8966
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 36,
+     "FP": 10,
+     "FN": 5,
+     "Precision": 0.7826,
+     "Recall": 0.878,
+     "F1": 0.8276
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 46,
+     "FN": 41,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9231,
+     "n_matcheadas": 39,
+     "tp_campo": 36
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 39,
+     "tp_campo": 39
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 39,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "65044",
+   "medicamento": "SYMBICORT FORTE TURBUHALER 320 microgramos/9 microgramos/INHALACION POLVO PARA INHALACION",
+   "n_gt": 40,
+   "n_pred": 45,
+   "metricas": {
+    "reaccion": {
+     "TP": 38,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8444,
+     "Recall": 0.95,
+     "F1": 0.8941
+    },
+    "sistema_individual": {
+     "TP": 37,
+     "FP": 8,
+     "FN": 3,
+     "Precision": 0.8222,
+     "Recall": 0.925,
+     "F1": 0.8706
+    },
+    "frecuencia_individual": {
+     "TP": 38,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8444,
+     "Recall": 0.95,
+     "F1": 0.8941
+    },
+    "pa_individual": {
+     "TP": 38,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8444,
+     "Recall": 0.95,
+     "F1": 0.8941
+    },
+    "reaccion+sistema": {
+     "TP": 37,
+     "FP": 8,
+     "FN": 3,
+     "Precision": 0.8222,
+     "Recall": 0.925,
+     "F1": 0.8706
+    },
+    "reaccion+frecuencia": {
+     "TP": 38,
+     "FP": 7,
+     "FN": 2,
+     "Precision": 0.8444,
+     "Recall": 0.95,
+     "F1": 0.8941
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 37,
+     "FP": 8,
+     "FN": 3,
+     "Precision": 0.8222,
+     "Recall": 0.925,
+     "F1": 0.8706
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 37,
+     "FP": 8,
+     "FN": 3,
+     "Precision": 0.8222,
+     "Recall": 0.925,
+     "F1": 0.8706
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9737,
+     "n_matcheadas": 38,
+     "tp_campo": 37
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 38,
+     "tp_campo": 38
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 38,
+     "tp_campo": 38
+    }
+   }
+  },
+  {
+   "codigo": "65600",
+   "medicamento": "AZITROMICINA CINFA 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "n_gt": 124,
+   "n_pred": 129,
+   "metricas": {
+    "reaccion": {
+     "TP": 97,
+     "FP": 32,
+     "FN": 27,
+     "Precision": 0.7519,
+     "Recall": 0.7823,
+     "F1": 0.7668
+    },
+    "sistema_individual": {
+     "TP": 88,
+     "FP": 41,
+     "FN": 36,
+     "Precision": 0.6822,
+     "Recall": 0.7097,
+     "F1": 0.6957
+    },
+    "frecuencia_individual": {
+     "TP": 94,
+     "FP": 35,
+     "FN": 30,
+     "Precision": 0.7287,
+     "Recall": 0.7581,
+     "F1": 0.7431
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 129,
+     "FN": 124,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 88,
+     "FP": 41,
+     "FN": 36,
+     "Precision": 0.6822,
+     "Recall": 0.7097,
+     "F1": 0.6957
+    },
+    "reaccion+frecuencia": {
+     "TP": 94,
+     "FP": 35,
+     "FN": 30,
+     "Precision": 0.7287,
+     "Recall": 0.7581,
+     "F1": 0.7431
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 85,
+     "FP": 44,
+     "FN": 39,
+     "Precision": 0.6589,
+     "Recall": 0.6855,
+     "F1": 0.6719
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 129,
+     "FN": 124,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9072,
+     "n_matcheadas": 97,
+     "tp_campo": 88
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9691,
+     "n_matcheadas": 97,
+     "tp_campo": 94
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 97,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "68477",
+   "medicamento": "LORAZEPAM CINFA 1 mg COMPRIMIDOS EFG",
+   "n_gt": 56,
+   "n_pred": 54,
+   "metricas": {
+    "reaccion": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "sistema_individual": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "frecuencia_individual": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "pa_individual": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "reaccion+sistema": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "reaccion+frecuencia": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 49,
+     "FP": 5,
+     "FN": 7,
+     "Precision": 0.9074,
+     "Recall": 0.875,
+     "F1": 0.8909
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 49,
+     "tp_campo": 49
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 49,
+     "tp_campo": 49
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 49,
+     "tp_campo": 49
+    }
+   }
+  },
+  {
+   "codigo": "73322",
+   "medicamento": "BROMAZEPAM KERN PHARMA 1,5 MG CAPSULAS EFG",
+   "n_gt": 41,
+   "n_pred": 45,
+   "metricas": {
+    "reaccion": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "sistema_individual": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "frecuencia_individual": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "pa_individual": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "reaccion+sistema": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "reaccion+frecuencia": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 35,
+     "FP": 10,
+     "FN": 6,
+     "Precision": 0.7778,
+     "Recall": 0.8537,
+     "F1": 0.814
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 35,
+     "tp_campo": 35
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 35,
+     "tp_campo": 35
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 35,
+     "tp_campo": 35
+    }
+   }
+  },
+  {
+   "codigo": "75005",
+   "medicamento": "LEVETIRACETAM CINFA 1000 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "n_gt": 71,
+   "n_pred": 87,
+   "metricas": {
+    "reaccion": {
+     "TP": 64,
+     "FP": 23,
+     "FN": 7,
+     "Precision": 0.7356,
+     "Recall": 0.9014,
+     "F1": 0.8101
+    },
+    "sistema_individual": {
+     "TP": 61,
+     "FP": 26,
+     "FN": 10,
+     "Precision": 0.7011,
+     "Recall": 0.8592,
+     "F1": 0.7722
+    },
+    "frecuencia_individual": {
+     "TP": 60,
+     "FP": 27,
+     "FN": 11,
+     "Precision": 0.6897,
+     "Recall": 0.8451,
+     "F1": 0.7595
+    },
+    "pa_individual": {
+     "TP": 64,
+     "FP": 23,
+     "FN": 7,
+     "Precision": 0.7356,
+     "Recall": 0.9014,
+     "F1": 0.8101
+    },
+    "reaccion+sistema": {
+     "TP": 61,
+     "FP": 26,
+     "FN": 10,
+     "Precision": 0.7011,
+     "Recall": 0.8592,
+     "F1": 0.7722
+    },
+    "reaccion+frecuencia": {
+     "TP": 60,
+     "FP": 27,
+     "FN": 11,
+     "Precision": 0.6897,
+     "Recall": 0.8451,
+     "F1": 0.7595
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 57,
+     "FP": 30,
+     "FN": 14,
+     "Precision": 0.6552,
+     "Recall": 0.8028,
+     "F1": 0.7215
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 57,
+     "FP": 30,
+     "FN": 14,
+     "Precision": 0.6552,
+     "Recall": 0.8028,
+     "F1": 0.7215
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9531,
+     "n_matcheadas": 64,
+     "tp_campo": 61
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9375,
+     "n_matcheadas": 64,
+     "tp_campo": 60
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 64,
+     "tp_campo": 64
+    }
+   }
+  },
+  {
+   "codigo": "75614",
+   "medicamento": "LEVOFLOXACINO CINFA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "n_gt": 108,
+   "n_pred": 109,
+   "metricas": {
+    "reaccion": {
+     "TP": 93,
+     "FP": 16,
+     "FN": 15,
+     "Precision": 0.8532,
+     "Recall": 0.8611,
+     "F1": 0.8571
+    },
+    "sistema_individual": {
+     "TP": 90,
+     "FP": 19,
+     "FN": 18,
+     "Precision": 0.8257,
+     "Recall": 0.8333,
+     "F1": 0.8295
+    },
+    "frecuencia_individual": {
+     "TP": 93,
+     "FP": 16,
+     "FN": 15,
+     "Precision": 0.8532,
+     "Recall": 0.8611,
+     "F1": 0.8571
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 109,
+     "FN": 108,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 90,
+     "FP": 19,
+     "FN": 18,
+     "Precision": 0.8257,
+     "Recall": 0.8333,
+     "F1": 0.8295
+    },
+    "reaccion+frecuencia": {
+     "TP": 93,
+     "FP": 16,
+     "FN": 15,
+     "Precision": 0.8532,
+     "Recall": 0.8611,
+     "F1": 0.8571
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 90,
+     "FP": 19,
+     "FN": 18,
+     "Precision": 0.8257,
+     "Recall": 0.8333,
+     "F1": 0.8295
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 109,
+     "FN": 108,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9677,
+     "n_matcheadas": 93,
+     "tp_campo": 90
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 93,
+     "tp_campo": 93
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 93,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "78903",
+   "medicamento": "BISOPROLOL CINFA 5 MG COMPRIMIDOS EFG",
+   "n_gt": 40,
+   "n_pred": 29,
+   "metricas": {
+    "reaccion": {
+     "TP": 21,
+     "FP": 8,
+     "FN": 19,
+     "Precision": 0.7241,
+     "Recall": 0.525,
+     "F1": 0.6087
+    },
+    "sistema_individual": {
+     "TP": 20,
+     "FP": 9,
+     "FN": 20,
+     "Precision": 0.6897,
+     "Recall": 0.5,
+     "F1": 0.5797
+    },
+    "frecuencia_individual": {
+     "TP": 19,
+     "FP": 10,
+     "FN": 21,
+     "Precision": 0.6552,
+     "Recall": 0.475,
+     "F1": 0.5507
+    },
+    "pa_individual": {
+     "TP": 21,
+     "FP": 8,
+     "FN": 19,
+     "Precision": 0.7241,
+     "Recall": 0.525,
+     "F1": 0.6087
+    },
+    "reaccion+sistema": {
+     "TP": 20,
+     "FP": 9,
+     "FN": 20,
+     "Precision": 0.6897,
+     "Recall": 0.5,
+     "F1": 0.5797
+    },
+    "reaccion+frecuencia": {
+     "TP": 19,
+     "FP": 10,
+     "FN": 21,
+     "Precision": 0.6552,
+     "Recall": 0.475,
+     "F1": 0.5507
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 18,
+     "FP": 11,
+     "FN": 22,
+     "Precision": 0.6207,
+     "Recall": 0.45,
+     "F1": 0.5217
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 18,
+     "FP": 11,
+     "FN": 22,
+     "Precision": 0.6207,
+     "Recall": 0.45,
+     "F1": 0.5217
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9524,
+     "n_matcheadas": 21,
+     "tp_campo": 20
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9048,
+     "n_matcheadas": 21,
+     "tp_campo": 19
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 21,
+     "tp_campo": 21
+    }
+   }
+  },
+  {
+   "codigo": "80368",
+   "medicamento": "LINEZOLID NORMON 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "n_gt": 105,
+   "n_pred": 71,
+   "metricas": {
+    "reaccion": {
+     "TP": 66,
+     "FP": 5,
+     "FN": 39,
+     "Precision": 0.9296,
+     "Recall": 0.6286,
+     "F1": 0.75
+    },
+    "sistema_individual": {
+     "TP": 63,
+     "FP": 8,
+     "FN": 42,
+     "Precision": 0.8873,
+     "Recall": 0.6,
+     "F1": 0.7159
+    },
+    "frecuencia_individual": {
+     "TP": 55,
+     "FP": 16,
+     "FN": 50,
+     "Precision": 0.7746,
+     "Recall": 0.5238,
+     "F1": 0.625
+    },
+    "pa_individual": {
+     "TP": 66,
+     "FP": 5,
+     "FN": 39,
+     "Precision": 0.9296,
+     "Recall": 0.6286,
+     "F1": 0.75
+    },
+    "reaccion+sistema": {
+     "TP": 63,
+     "FP": 8,
+     "FN": 42,
+     "Precision": 0.8873,
+     "Recall": 0.6,
+     "F1": 0.7159
+    },
+    "reaccion+frecuencia": {
+     "TP": 55,
+     "FP": 16,
+     "FN": 50,
+     "Precision": 0.7746,
+     "Recall": 0.5238,
+     "F1": 0.625
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 54,
+     "FP": 17,
+     "FN": 51,
+     "Precision": 0.7606,
+     "Recall": 0.5143,
+     "F1": 0.6136
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 54,
+     "FP": 17,
+     "FN": 51,
+     "Precision": 0.7606,
+     "Recall": 0.5143,
+     "F1": 0.6136
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9545,
+     "n_matcheadas": 66,
+     "tp_campo": 63
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.8333,
+     "n_matcheadas": 66,
+     "tp_campo": 55
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 66,
+     "tp_campo": 66
+    }
+   }
+  },
+  {
+   "codigo": "81115",
+   "medicamento": "SYMBICORT 160 MICROGRAMOS/4,5 MICROGRAMOS/INHALACION SUSPENSION PARA INHALACION EN ENVASE A PRESION",
+   "n_gt": 43,
+   "n_pred": 45,
+   "metricas": {
+    "reaccion": {
+     "TP": 41,
+     "FP": 4,
+     "FN": 2,
+     "Precision": 0.9111,
+     "Recall": 0.9535,
+     "F1": 0.9318
+    },
+    "sistema_individual": {
+     "TP": 40,
+     "FP": 5,
+     "FN": 3,
+     "Precision": 0.8889,
+     "Recall": 0.9302,
+     "F1": 0.9091
+    },
+    "frecuencia_individual": {
+     "TP": 41,
+     "FP": 4,
+     "FN": 2,
+     "Precision": 0.9111,
+     "Recall": 0.9535,
+     "F1": 0.9318
+    },
+    "pa_individual": {
+     "TP": 41,
+     "FP": 4,
+     "FN": 2,
+     "Precision": 0.9111,
+     "Recall": 0.9535,
+     "F1": 0.9318
+    },
+    "reaccion+sistema": {
+     "TP": 40,
+     "FP": 5,
+     "FN": 3,
+     "Precision": 0.8889,
+     "Recall": 0.9302,
+     "F1": 0.9091
+    },
+    "reaccion+frecuencia": {
+     "TP": 41,
+     "FP": 4,
+     "FN": 2,
+     "Precision": 0.9111,
+     "Recall": 0.9535,
+     "F1": 0.9318
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 40,
+     "FP": 5,
+     "FN": 3,
+     "Precision": 0.8889,
+     "Recall": 0.9302,
+     "F1": 0.9091
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 40,
+     "FP": 5,
+     "FN": 3,
+     "Precision": 0.8889,
+     "Recall": 0.9302,
+     "F1": 0.9091
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9756,
+     "n_matcheadas": 41,
+     "tp_campo": 40
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 41,
+     "tp_campo": 41
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 41,
+     "tp_campo": 41
+    }
+   }
+  },
+  {
+   "codigo": "84067",
+   "medicamento": "ATAZANAVIR STADA 200 MG CAPSULAS DURAS EFG",
+   "n_gt": 72,
+   "n_pred": 84,
+   "metricas": {
+    "reaccion": {
+     "TP": 70,
+     "FP": 14,
+     "FN": 2,
+     "Precision": 0.8333,
+     "Recall": 0.9722,
+     "F1": 0.8974
+    },
+    "sistema_individual": {
+     "TP": 63,
+     "FP": 21,
+     "FN": 9,
+     "Precision": 0.75,
+     "Recall": 0.875,
+     "F1": 0.8077
+    },
+    "frecuencia_individual": {
+     "TP": 69,
+     "FP": 15,
+     "FN": 3,
+     "Precision": 0.8214,
+     "Recall": 0.9583,
+     "F1": 0.8846
+    },
+    "pa_individual": {
+     "TP": 70,
+     "FP": 14,
+     "FN": 2,
+     "Precision": 0.8333,
+     "Recall": 0.9722,
+     "F1": 0.8974
+    },
+    "reaccion+sistema": {
+     "TP": 63,
+     "FP": 21,
+     "FN": 9,
+     "Precision": 0.75,
+     "Recall": 0.875,
+     "F1": 0.8077
+    },
+    "reaccion+frecuencia": {
+     "TP": 69,
+     "FP": 15,
+     "FN": 3,
+     "Precision": 0.8214,
+     "Recall": 0.9583,
+     "F1": 0.8846
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 62,
+     "FP": 22,
+     "FN": 10,
+     "Precision": 0.7381,
+     "Recall": 0.8611,
+     "F1": 0.7949
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 62,
+     "FP": 22,
+     "FN": 10,
+     "Precision": 0.7381,
+     "Recall": 0.8611,
+     "F1": 0.7949
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9,
+     "n_matcheadas": 70,
+     "tp_campo": 63
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9857,
+     "n_matcheadas": 70,
+     "tp_campo": 69
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 70,
+     "tp_campo": 70
+    }
+   }
+  },
+  {
+   "codigo": "84088",
+   "medicamento": "SUXAMETONIO ETHYPHARM 50 MG/ML SOLUCION INYECTABLE Y PARA PERFUSIÓN EFG",
+   "n_gt": 22,
+   "n_pred": 23,
+   "metricas": {
+    "reaccion": {
+     "TP": 21,
+     "FP": 2,
+     "FN": 1,
+     "Precision": 0.913,
+     "Recall": 0.9545,
+     "F1": 0.9333
+    },
+    "sistema_individual": {
+     "TP": 20,
+     "FP": 3,
+     "FN": 2,
+     "Precision": 0.8696,
+     "Recall": 0.9091,
+     "F1": 0.8889
+    },
+    "frecuencia_individual": {
+     "TP": 20,
+     "FP": 3,
+     "FN": 2,
+     "Precision": 0.8696,
+     "Recall": 0.9091,
+     "F1": 0.8889
+    },
+    "pa_individual": {
+     "TP": 0,
+     "FP": 23,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "reaccion+sistema": {
+     "TP": 20,
+     "FP": 3,
+     "FN": 2,
+     "Precision": 0.8696,
+     "Recall": 0.9091,
+     "F1": 0.8889
+    },
+    "reaccion+frecuencia": {
+     "TP": 20,
+     "FP": 3,
+     "FN": 2,
+     "Precision": 0.8696,
+     "Recall": 0.9091,
+     "F1": 0.8889
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 19,
+     "FP": 4,
+     "FN": 3,
+     "Precision": 0.8261,
+     "Recall": 0.8636,
+     "F1": 0.8444
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 0,
+     "FP": 23,
+     "FN": 22,
+     "Precision": 0.0,
+     "Recall": 0.0,
+     "F1": 0.0
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9524,
+     "n_matcheadas": 21,
+     "tp_campo": 20
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9524,
+     "n_matcheadas": 21,
+     "tp_campo": 20
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 0.0,
+     "n_matcheadas": 21,
+     "tp_campo": 0
+    }
+   }
+  },
+  {
+   "codigo": "85989",
+   "medicamento": "Sunitinib Dr. Reddys 12,5 mg cápsulas duras EFG",
+   "n_gt": 164,
+   "n_pred": 174,
+   "metricas": {
+    "reaccion": {
+     "TP": 158,
+     "FP": 16,
+     "FN": 6,
+     "Precision": 0.908,
+     "Recall": 0.9634,
+     "F1": 0.9349
+    },
+    "sistema_individual": {
+     "TP": 146,
+     "FP": 28,
+     "FN": 18,
+     "Precision": 0.8391,
+     "Recall": 0.8902,
+     "F1": 0.8639
+    },
+    "frecuencia_individual": {
+     "TP": 152,
+     "FP": 22,
+     "FN": 12,
+     "Precision": 0.8736,
+     "Recall": 0.9268,
+     "F1": 0.8994
+    },
+    "pa_individual": {
+     "TP": 158,
+     "FP": 16,
+     "FN": 6,
+     "Precision": 0.908,
+     "Recall": 0.9634,
+     "F1": 0.9349
+    },
+    "reaccion+sistema": {
+     "TP": 146,
+     "FP": 28,
+     "FN": 18,
+     "Precision": 0.8391,
+     "Recall": 0.8902,
+     "F1": 0.8639
+    },
+    "reaccion+frecuencia": {
+     "TP": 152,
+     "FP": 22,
+     "FN": 12,
+     "Precision": 0.8736,
+     "Recall": 0.9268,
+     "F1": 0.8994
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 140,
+     "FP": 34,
+     "FN": 24,
+     "Precision": 0.8046,
+     "Recall": 0.8537,
+     "F1": 0.8284
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 140,
+     "FP": 34,
+     "FN": 24,
+     "Precision": 0.8046,
+     "Recall": 0.8537,
+     "F1": 0.8284
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9241,
+     "n_matcheadas": 158,
+     "tp_campo": 146
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.962,
+     "n_matcheadas": 158,
+     "tp_campo": 152
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 158,
+     "tp_campo": 158
+    }
+   }
+  },
+  {
+   "codigo": "107395041",
+   "medicamento": "INVEGA 3 MG COMPRIMIDOS DE LIBERACION PROLONGADA",
+   "n_gt": 206,
+   "n_pred": 187,
+   "metricas": {
+    "reaccion": {
+     "TP": 176,
+     "FP": 11,
+     "FN": 30,
+     "Precision": 0.9412,
+     "Recall": 0.8544,
+     "F1": 0.8957
+    },
+    "sistema_individual": {
+     "TP": 173,
+     "FP": 14,
+     "FN": 33,
+     "Precision": 0.9251,
+     "Recall": 0.8398,
+     "F1": 0.8804
+    },
+    "frecuencia_individual": {
+     "TP": 126,
+     "FP": 61,
+     "FN": 80,
+     "Precision": 0.6738,
+     "Recall": 0.6117,
+     "F1": 0.6412
+    },
+    "pa_individual": {
+     "TP": 176,
+     "FP": 11,
+     "FN": 30,
+     "Precision": 0.9412,
+     "Recall": 0.8544,
+     "F1": 0.8957
+    },
+    "reaccion+sistema": {
+     "TP": 173,
+     "FP": 14,
+     "FN": 33,
+     "Precision": 0.9251,
+     "Recall": 0.8398,
+     "F1": 0.8804
+    },
+    "reaccion+frecuencia": {
+     "TP": 126,
+     "FP": 61,
+     "FN": 80,
+     "Precision": 0.6738,
+     "Recall": 0.6117,
+     "F1": 0.6412
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 124,
+     "FP": 63,
+     "FN": 82,
+     "Precision": 0.6631,
+     "Recall": 0.6019,
+     "F1": 0.631
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 124,
+     "FP": 63,
+     "FN": 82,
+     "Precision": 0.6631,
+     "Recall": 0.6019,
+     "F1": 0.631
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.983,
+     "n_matcheadas": 176,
+     "tp_campo": 173
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.7159,
+     "n_matcheadas": 176,
+     "tp_campo": 126
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 176,
+     "tp_campo": 176
+    }
+   }
+  },
+  {
+   "codigo": "113845016",
+   "medicamento": "IMATINIB ACCORD 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG",
+   "n_gt": 243,
+   "n_pred": 190,
+   "metricas": {
+    "reaccion": {
+     "TP": 185,
+     "FP": 5,
+     "FN": 58,
+     "Precision": 0.9737,
+     "Recall": 0.7613,
+     "F1": 0.8545
+    },
+    "sistema_individual": {
+     "TP": 182,
+     "FP": 8,
+     "FN": 61,
+     "Precision": 0.9579,
+     "Recall": 0.749,
+     "F1": 0.8406
+    },
+    "frecuencia_individual": {
+     "TP": 184,
+     "FP": 6,
+     "FN": 59,
+     "Precision": 0.9684,
+     "Recall": 0.7572,
+     "F1": 0.8499
+    },
+    "pa_individual": {
+     "TP": 185,
+     "FP": 5,
+     "FN": 58,
+     "Precision": 0.9737,
+     "Recall": 0.7613,
+     "F1": 0.8545
+    },
+    "reaccion+sistema": {
+     "TP": 182,
+     "FP": 8,
+     "FN": 61,
+     "Precision": 0.9579,
+     "Recall": 0.749,
+     "F1": 0.8406
+    },
+    "reaccion+frecuencia": {
+     "TP": 184,
+     "FP": 6,
+     "FN": 59,
+     "Precision": 0.9684,
+     "Recall": 0.7572,
+     "F1": 0.8499
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 181,
+     "FP": 9,
+     "FN": 62,
+     "Precision": 0.9526,
+     "Recall": 0.7449,
+     "F1": 0.836
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 181,
+     "FP": 9,
+     "FN": 62,
+     "Precision": 0.9526,
+     "Recall": 0.7449,
+     "F1": 0.836
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 0.9838,
+     "n_matcheadas": 185,
+     "tp_campo": 182
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 0.9946,
+     "n_matcheadas": 185,
+     "tp_campo": 184
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 185,
+     "tp_campo": 185
+    }
+   }
+  },
+  {
+   "codigo": "113907004",
+   "medicamento": "ADEMPAS 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "n_gt": 21,
+   "n_pred": 21,
+   "metricas": {
+    "reaccion": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "sistema_individual": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "frecuencia_individual": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "pa_individual": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "reaccion+sistema": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "reaccion+frecuencia": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "reaccion+sistema+frecuencia": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "reaccion+sistema+frecuencia+pa": {
+     "TP": 20,
+     "FP": 1,
+     "FN": 1,
+     "Precision": 0.9524,
+     "Recall": 0.9524,
+     "F1": 0.9524
+    },
+    "sistema_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 20,
+     "tp_campo": 20
+    },
+    "frecuencia_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 20,
+     "tp_campo": 20
+    },
+    "pa_dado_reaccion": {
+     "precision_condicional": 1.0,
+     "n_matcheadas": 20,
+     "tp_campo": 20
+    }
+   }
+  }
+ ],
+ "_meta_ablacion": {
+  "celda": "gpt-4o__B",
+  "modo": "u0.85",
+  "umbral": 0.85,
+  "matcher_backend": "openai",
+  "matcher_modelo": "text-embedding-3-small",
+  "huella_config": "e7836e676fa3",
+  "temperatura": 0.0,
+  "max_tokens_respuesta": 16000,
+  "llama_do_sample": false,
+  "max_chars_whole": 120000,
+  "matcher_umbral": 0.72,
+  "modelo_openai": "gpt-4o",
+  "modelo_llama": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "freq_alias_activo": true,
+  "fallback_truncado": false,
+  "max_chars_trozo": 30000
+ }
+}

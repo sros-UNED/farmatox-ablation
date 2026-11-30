@@ -1,0 +1,27 @@
+# Entorno LOCAL de la ablación (iMac) — SIN torch.
+#
+# Verificado sobre el árbol de importaciones: en vendor/ todas las dependencias
+# pesadas se importan de forma DIFERIDA, dentro de las funciones que las usan
+# (sentence_transformers en la línea 428 del evaluador, openai en la 480; torch
+# y transformers en las líneas 171-172 del extractor). Por eso este entorno,
+# sin torch ni transformers, ejecuta:
+#
+#   config.py            preparar_snapshot.py     representaciones.py
+#   ejecutar_celda.py    (solo --extractor gpt-4o)
+#   baselines.py         (solo --extractor lexico-inducido / lexico-gazetteer)
+#   evaluar_celda.py     (solo con MATCHER_BACKEND=openai)
+#   agregar_matriz.py
+#
+# torch hace falta únicamente para el matcher SapBERT en local y para la celda
+# llama-3-8b / bsc-zeroshot. Ver requirements-local-torch.txt y
+# requirements-gpu.txt.
+#
+# NO instalar nada de esto en el entorno 'farmatox'.
+
+numpy>=1.24
+pandas>=2.0
+openpyxl>=3.1
+matplotlib>=3.7
+python-dotenv>=1.0
+requests>=2.31
+openai>=1.30

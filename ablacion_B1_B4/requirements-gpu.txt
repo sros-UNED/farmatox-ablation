@@ -1,0 +1,15 @@
+# Entorno GPU (emet) — Linux, sin las restricciones de macOS.
+#
+# Cubre la celda llama-3-8b, el baseline bsc-zeroshot y el matcher SapBERT de
+# la evaluación. Instala torch con la rueda de CUDA que corresponda al servidor
+# (ver pytorch.org) ANTES del resto si la genérica no sirve.
+
+numpy>=1.24
+pandas>=2.0
+openpyxl>=3.1
+python-dotenv>=1.0
+
+torch
+transformers>=4.40
+accelerate>=0.30
+sentence-transformers>=2.7

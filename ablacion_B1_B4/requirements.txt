@@ -1,0 +1,15 @@
+# OBSOLETO — no usar.
+#
+# Este fichero mezclaba las dependencias locales y las de GPU en una sola lista,
+# lo que invitaba a instalar torch y transformers donde no hacen falta.
+# Sustituido por:
+#
+#   requirements-local.txt   entorno del iMac (sin spaCy; torch sólo para el matcher)
+#   requirements-gpu.txt     entorno de emet (celda llama-3-8b y baseline bsc-zeroshot)
+#
+# Y para crearlos:
+#
+#   bash crear_entorno.sh          -> farmatox-abl
+#   bash crear_entorno.sh gpu      -> farmatox-abl-gpu
+#
+# Ver la sección 2.1 del README: el entorno 'farmatox' no hay que tocarlo.

@@ -1,0 +1,283 @@
+{
+ "_meta": {
+  "celda": "lexico-inducido__C",
+  "extractor": "lexico-inducido",
+  "condicion": "C",
+  "estrategia": "baseline",
+  "gazetteer": null,
+  "modelo_ner": null,
+  "huella_config": "e7836e676fa3",
+  "temperatura": 0.0,
+  "max_tokens_respuesta": 16000,
+  "llama_do_sample": false,
+  "max_chars_whole": 120000,
+  "matcher_backend": "openai",
+  "matcher_modelo": "text-embedding-3-small",
+  "matcher_umbral": 0.72,
+  "modelo_openai": "gpt-4o",
+  "modelo_llama": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "freq_alias_activo": true
+ },
+ "por_medicamento": {
+  "06960": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 70,
+   "n_chars_entrada": 7842,
+   "tamano_vocabulario": 948,
+   "latencia_s": 0.08,
+   "coste_estimado_usd": 0.0
+  },
+  "107395041": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 288,
+   "n_chars_entrada": 26703,
+   "tamano_vocabulario": 876,
+   "latencia_s": 0.02,
+   "coste_estimado_usd": 0.0
+  },
+  "113845016": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 341,
+   "n_chars_entrada": 29601,
+   "tamano_vocabulario": 856,
+   "latencia_s": 0.03,
+   "coste_estimado_usd": 0.0
+  },
+  "113907004": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 42,
+   "n_chars_entrada": 6174,
+   "tamano_vocabulario": 958,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "23622": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 20,
+   "n_chars_entrada": 3240,
+   "tamano_vocabulario": 949,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "39411": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 18,
+   "n_chars_entrada": 2710,
+   "tamano_vocabulario": 946,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "40537": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 100,
+   "n_chars_entrada": 7270,
+   "tamano_vocabulario": 924,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "48557": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 43,
+   "n_chars_entrada": 6104,
+   "tamano_vocabulario": 942,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "60724": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 84,
+   "n_chars_entrada": 7235,
+   "tamano_vocabulario": 948,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "61184": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 41,
+   "n_chars_entrada": 3620,
+   "tamano_vocabulario": 946,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "62223": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 49,
+   "n_chars_entrada": 5352,
+   "tamano_vocabulario": 941,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "62305": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 76,
+   "n_chars_entrada": 5821,
+   "tamano_vocabulario": 927,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "62422": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 111,
+   "n_chars_entrada": 9302,
+   "tamano_vocabulario": 935,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "62825": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 65,
+   "n_chars_entrada": 10045,
+   "tamano_vocabulario": 937,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "65044": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 96,
+   "n_chars_entrada": 9190,
+   "tamano_vocabulario": 959,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "65600": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 176,
+   "n_chars_entrada": 13154,
+   "tamano_vocabulario": 924,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "68477": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 82,
+   "n_chars_entrada": 8150,
+   "tamano_vocabulario": 938,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "73322": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 65,
+   "n_chars_entrada": 6504,
+   "tamano_vocabulario": 945,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "75005": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 124,
+   "n_chars_entrada": 13681,
+   "tamano_vocabulario": 942,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "75614": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 198,
+   "n_chars_entrada": 14458,
+   "tamano_vocabulario": 929,
+   "latencia_s": 0.02,
+   "coste_estimado_usd": 0.0
+  },
+  "78903": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 61,
+   "n_chars_entrada": 7106,
+   "tamano_vocabulario": 948,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "80368": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 110,
+   "n_chars_entrada": 13480,
+   "tamano_vocabulario": 902,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "81115": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 95,
+   "n_chars_entrada": 8779,
+   "tamano_vocabulario": 958,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "84067": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 122,
+   "n_chars_entrada": 15220,
+   "tamano_vocabulario": 945,
+   "latencia_s": 0.02,
+   "coste_estimado_usd": 0.0
+  },
+  "84088": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 29,
+   "n_chars_entrada": 5863,
+   "tamano_vocabulario": 947,
+   "latencia_s": 0.01,
+   "coste_estimado_usd": 0.0
+  },
+  "85989": {
+   "estrategia": "baseline",
+   "json_valido": true,
+   "truncado": false,
+   "n_reacciones": 244,
+   "n_chars_entrada": 37092,
+   "tamano_vocabulario": 895,
+   "latencia_s": 0.03,
+   "coste_estimado_usd": 0.0
+  }
+ }
+}

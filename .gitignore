@@ -1,0 +1,18 @@
+# Credentials — never commit
+.env
+.env.*
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Caches, logs and large intermediates (not distributed)
+embeddings_cache*.json
+*.log
+logs/
+cache_html_cima/
+*.pkl
+
+# macOS
+.DS_Store

@@ -1,0 +1,14 @@
+# Entorno de EXTRACCIÓN en emet. Solo lo que hace falta para cargar un modelo
+# abierto y generar. La evaluación NO se hace aquí: necesita la clave de OpenAI
+# para el emparejador semántico y se ejecuta en el portátil.
+#
+# torch se instala APARTE, con la rueda de CUDA del servidor (ver README_EMET.md
+# paso 2). No lo pongas en este fichero: la rueda genérica de PyPI puede traer
+# una versión de CUDA que no corresponda al driver.
+
+transformers>=4.43
+accelerate>=0.30
+huggingface_hub>=0.24
+safetensors>=0.4
+sentencepiece>=0.2
+protobuf>=4.25
