@@ -135,8 +135,9 @@ python preparar_snapshot.py
 python representaciones.py --todas
 ```
 
-The full guide, with every option, is in
-[`ablacion_B1_B4/README.md`](ablacion_B1_B4/README.md) (Spanish).
+The full guide, with every step and option, is in
+[`ablacion_B1_B4/README.md`](ablacion_B1_B4/README.md); it also describes
+the files of the blind adjudication of the matcher.
 
 ## Configuration
 
