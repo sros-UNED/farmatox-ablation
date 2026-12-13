@@ -36,6 +36,8 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
 ├── requirements-pipeline.txt     # dependencies of the notebooks
 └── ablacion_B1_B4/               # ablation study
     ├── README.md                 # detailed guide (Spanish): every step and option
+    ├── reproducir.py             # one command: regenerates the tables of the paper
+    ├── articulo/generar_tablas.py   # builds every table from the stored scores
     ├── config.py                 # paths, models, prompt settings, matcher settings
     ├── preparar_snapshot.py      # frozen Section 4.8 snapshot of the 26 SmPCs
     ├── representaciones.py       # builds representations A, B and C
@@ -79,15 +81,22 @@ and the variants with PyTorch (local SapBERT matcher) or for a GPU server.
 All commands below are run from `ablacion_B1_B4/`.
 
 **1. From the stored scores (no API key, no GPU).** The model outputs and the
-scores of the 14 configurations are included, so the results matrix of the
-paper is rebuilt with:
+scores of the 14 configurations are included. One command regenerates the six
+tables of the paper (results matrix, paired contrasts with bootstrap intervals
+and Holm-corrected tests, threshold sensitivity, detection versus attribution,
+and the blind adjudication) in `articulo/tablas85/`:
+
+```bash
+python reproducir.py
+```
+
+The results matrix at any single threshold is also available on its own
+(tables in `matriz/`):
 
 ```bash
 python agregar_matriz.py --modo u0.85     # operating threshold of the paper
 python agregar_matriz.py --modo u0.70     # or any of 0.70, 0.75, 0.80, 0.90, 0.95
-```
-
-The tables go to `matriz/`. The dictionary baseline needs no model and can be
+``` The dictionary baseline needs no model and can be
 re-run from scratch:
 
 ```bash
