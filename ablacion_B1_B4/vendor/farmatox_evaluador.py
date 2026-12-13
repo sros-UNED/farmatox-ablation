@@ -1,12 +1,4 @@
 """
-1:- Conectar VPN
-2:- Ejecutar ssh emet_gpu, conviene salir y entrar para que se ejecute internamente
-    gpu_120.sh para seleccionar el entorno
-    
-la carpeta /workspace del contenedor está montada (lo que en Docker se conoce como un bind mount) sobre una carpeta llamada farmatox en el servidor, significa que ambas carpetas están conectadas y compartidas en tiempo real.
-
-Usando filezilla  cualquier archivo que metas en la carpeta farmatox del servidor aparecerá mágicamente e inmediatamente dentro de /workspace en el contenedor, y viceversa.
-
 farmatox_evaluador.py
 =====================
 Evalúa el rendimiento del extractor de reacciones adversas comparando:
@@ -89,7 +81,9 @@ except ImportError:
 # CONFIGURACIÓN
 # ============================================================
 
-ENV_FILE          = Path("/Users/salvador/GitHub/farmatox/.env")
+# .env en la raíz del repositorio (vendor/ → ablacion_B1_B4/ → raíz);
+# se puede apuntar a otro con la variable de entorno FARMATOX_ENV.
+ENV_FILE          = Path(os.getenv("FARMATOX_ENV", Path(__file__).resolve().parents[2] / ".env"))
 SIM_THRESHOLD     = float(os.getenv("SIM_THRESHOLD", "0.72"))
 EMBEDDING_BACKEND = os.getenv("EMBEDDING_BACKEND", "openai")
 

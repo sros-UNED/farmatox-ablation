@@ -1,5 +1,9 @@
 # Dos corridas nuevas en emet: Mistral Nemo y la cata de vocabulario
 
+> *emet* es el alias SSH del servidor con GPU del grupo, en el que se
+> ejecutaron los modelos abiertos. En otra máquina, sustitúyelo por el de tu
+> servidor; las órdenes son las mismas.
+
 Las dos usan el mismo código que ya tienes. Lo único que hay que subir es el
 paquete actualizado, porque trae `config.py` con el alias de Nemo y la variable
 de la cata, `ejecutar_celda.py` con el parche del prompt, y dos guiones nuevos.
@@ -11,13 +15,13 @@ de la cata, `ejecutar_celda.py` con el parche del prompt, y dos guiones nuevos.
 Desde **tu portátil**:
 
 ```bash
-scp /Users/salvador/farmatox_outputs/farmatox_abl_emet.tar.gz emet:~/
+scp ~/farmatox_abl_emet.tar.gz emet:~/
 ```
 
 Desde **emet**:
 
 ```bash
-tar xzf ~/farmatox_abl_emet.tar.gz -C /home/sros/farmatox_abl
+tar xzf ~/farmatox_abl_emet.tar.gz -C ~/farmatox_abl
 ```
 
 El `-C` es obligatorio: el paquete no lleva carpeta propia dentro y sin él te
@@ -38,7 +42,7 @@ tmux new -s nemo
 **Panel 1 — el servidor:**
 
 ```bash
-cd /home/sros/farmatox_abl
+cd ~/farmatox_abl
 bash emet/servir_nemo.sh
 ```
 
@@ -51,7 +55,7 @@ Abre el segundo panel con **Ctrl-B** y luego **C**.
 **Panel 2 — comprobar y lanzar:**
 
 ```bash
-cd /home/sros/farmatox_abl
+cd ~/farmatox_abl
 curl -s http://localhost:8000/v1/models        # debe responder con el modelo
 bash emet/ejecutar_todo.sh mistral-nemo-12b
 ```
@@ -78,7 +82,7 @@ ruta de inferencia a la vez, y dejaría de ser comparable con la celda base.
 Con el servidor de Nemo ya parado:
 
 ```bash
-cd /home/sros/farmatox_abl
+cd ~/farmatox_abl
 nohup bash emet/cata_vocabulario.sh > logs/cata.log 2>&1 &
 tail -f logs/cata.log
 ```

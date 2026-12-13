@@ -1,6 +1,10 @@
 # Credentials — never commit
 .env
 .env.*
+!.env.example
+
+# Local outputs of the pipeline notebooks (see FARMATOX_OUTPUTS)
+salidas_pipeline/
 
 # Python / notebooks
 __pycache__/

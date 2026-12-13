@@ -361,8 +361,8 @@ def construir(condicion: str, fuente: str = "snapshot",
         "_meta": {
             "condicion": condicion,
             "n_medicamentos": 0,
-            "fichas_json": str(config.FICHAS_JSON),
-            "ground_truth": str(config.GROUND_TRUTH_XLSX),
+            "fichas_json": config.ruta_publica(config.FICHAS_JSON),
+            "ground_truth": config.ruta_publica(config.GROUND_TRUTH_XLSX),
             **config.resumen(),
         }
     }

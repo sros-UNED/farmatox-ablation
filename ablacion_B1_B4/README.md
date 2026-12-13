@@ -4,16 +4,16 @@ Código para el experimento que falta en el artículo: la **condición de contro
 del andamiaje discursivo (B1) y los **baselines** (B4), ejecutados como una sola
 matriz de dos ejes para que todas las celdas sean comparables entre sí.
 
-Todo vive en este subdirectorio. **No se ha modificado ningún fichero del
-repositorio original.** El código del pipeline y del evaluador se reutiliza tal
-cual desde `vendor/`, que contiene las celdas de los notebooks extraídas
-literalmente:
+Todo vive en este subdirectorio. El código del pipeline y del evaluador se
+reutiliza desde `vendor/`, que contiene las celdas de los notebooks extraídas
+literalmente; lo único que se ha cambiado en ellas son las rutas, que ahora son
+relativas a la raíz del repositorio:
 
 | `vendor/` | Origen |
 |---|---|
-| `farmatox_extractor.py` | celda 7 de `farmatox_code_dataset/code/5_json_enrichement.ipynb` |
+| `farmatox_extractor.py` | celda 7 de `pipeline/5_enriqueciendo_json_final.ipynb` |
 | `entry_point_original.py` | celda 9 del mismo notebook (referencia, no se ejecuta) |
-| `farmatox_evaluador.py` | celda 3 de `farmatox_code_dataset/code/6_evaluation.ipynb` |
+| `farmatox_evaluador.py` | celda 3 de `pipeline/6_evaluacion.ipynb` |
 | `entry_point_evaluador.py` | celda 6 del mismo notebook (referencia, no se ejecuta) |
 
 ---
@@ -92,7 +92,7 @@ línea 428 del evaluador, `openai` en la 480, `torch` y `transformers` en las
 ### Tres modos
 
 ```bash
-cd /Users/salvador/GitHub/farmatox/ablacion_B1_B4
+cd farmatox-ablation/ablacion_B1_B4
 
 bash crear_entorno.sh                # 'farmatox-abl' SIN torch  ← recomendado
 bash crear_entorno.sh local-torch    # 'farmatox-abl' + matcher SapBERT local
@@ -131,14 +131,15 @@ tiene que ser para **todas** las celdas, nunca a medias.
 
 ### 2.2 Credenciales
 
-Se usa el `.env` que ya existe en la raíz del repositorio
-(`/Users/salvador/GitHub/farmatox/.env`), del que se lee `OPENAI_API_KEY`. No se
-copia ni se duplica en ningún sitio.
+Se usa el fichero `.env` de la raíz del repositorio, del que se lee
+`OPENAI_API_KEY`. No se versiona: se crea copiando la plantilla
+(`cp .env.example .env`) y rellenando la clave.
 
 ### 2.3 Ficheros de entrada
 
-Están en `/Users/salvador/farmatox_outputs/datos correctos`, que es lo que
-`config.py` toma por defecto:
+Los generan los notebooks de `pipeline/` en la carpeta indicada por
+`FARMATOX_OUTPUTS` en el `.env` (por defecto, `salidas_pipeline/` en la raíz
+del repositorio), que es donde los busca `config.py`:
 
 | Fichero | Tamaño | Para qué |
 |---|---|---|
