@@ -380,7 +380,15 @@ log = _setup_logger()
 # ============================================================
 
 _emb_cache: dict[str, list[float]] = {}
-_active_cache_path: Path = Path("embeddings_cache_openai.json")
+_cache_modificada: bool = False
+
+# Carpeta de las cachés: la de la ablación (vendor/ → ablacion_B1_B4/), sea cual
+# sea el directorio desde el que se lance. Se cambia con FARMATOX_CACHE_DIR.
+_DIR_CACHE = Path(os.getenv("FARMATOX_CACHE_DIR", Path(__file__).resolve().parents[1]))
+_active_cache_path: Path = _DIR_CACHE / "embeddings_cache_openai.json"
+
+# Marca de "sin clave": se evalúa solo con los embeddings que ya están en caché.
+SOLO_CACHE = object()
 
 
 #def _cache_path(backend: str) -> Path:
@@ -389,21 +397,38 @@ def _cache_path(backend: str) -> Path:
     if backend == "local":
         # Incluye el nombre del modelo en el fichero de caché
         model_slug = LOCAL_EMBEDDING_MODEL.replace("/", "_").replace("-", "_")
-        return Path(f"embeddings_cache_local_{model_slug}.json")
-    return Path(f"embeddings_cache_{backend}.json")
+        return _DIR_CACHE / f"embeddings_cache_local_{model_slug}.json"
+    return _DIR_CACHE / f"embeddings_cache_{backend}.json"
 
 def _cargar_cache(backend: str) -> None:
-    global _emb_cache, _active_cache_path
+    """
+    Carga la caché de embeddings. Si no existe el .json pero sí su versión
+    comprimida (.json.gz, la que se distribuye con el repositorio), se lee
+    esa. Al guardar se escribe siempre el .json sin comprimir.
+    """
+    global _emb_cache, _active_cache_path, _cache_modificada
+    import gzip
     _active_cache_path = _cache_path(backend)
+    _cache_modificada = False
+    comprimida = _active_cache_path.with_name(_active_cache_path.name + ".gz")
     if _active_cache_path.exists():
         with open(_active_cache_path, "r", encoding="utf-8") as f:
             _emb_cache = json.load(f)
         log.info("Caché [%s] cargada: %d entradas.", backend, len(_emb_cache))
+    elif comprimida.exists():
+        with gzip.open(comprimida, "rt", encoding="utf-8") as f:
+            _emb_cache = json.load(f)
+        log.info("Caché [%s] cargada de %s: %d entradas.",
+                 backend, comprimida.name, len(_emb_cache))
     else:
         _emb_cache = {}
 
 
 def _guardar_cache() -> None:
+    # Si no se ha calculado ningún embedding nuevo, no hay nada que guardar
+    # (y no se reescribe un fichero de decenas de MB en cada fármaco).
+    if not _cache_modificada:
+        return
     # Escritura atomica: si el proceso muere a mitad, el fichero vivo
     # sigue intacto porque solo se sustituye al final y de una pieza.
     import os, tempfile
@@ -450,9 +475,17 @@ def _init_local_model(model_name: str) -> None:
 # ============================================================
 
 def _get_embedding(texto: str, client: Any) -> list[float]:
+    global _cache_modificada
     key = texto.strip().lower()
     if key in _emb_cache:
         return _emb_cache[key]
+    if client is SOLO_CACHE:
+        raise RuntimeError(
+            f"El término {key!r} no está en la caché de embeddings y no hay "
+            "OPENAI_API_KEY para calcularlo. Añade la clave al fichero .env de "
+            "la raíz del repositorio."
+        )
+    _cache_modificada = True
     if client is not None:
         resp = client.embeddings.create(model=OPENAI_EMBEDDING_MODEL, input=[key])
         vec = resp.data[0].embedding
@@ -486,12 +519,14 @@ def inicializar_embeddings(
 ) -> Any:
     _cargar_cache(backend)
     if backend == "openai":
-        from openai import OpenAI
         api_key = os.getenv("OPENAI_API_KEY")
         if not api_key:
-            raise EnvironmentError(
-                "Falta OPENAI_API_KEY. Añádela al .env o usa --backend local."
-            )
+            # Sin clave se puede evaluar igual si todos los términos están en la
+            # caché (la que acompaña al repositorio cubre las salidas publicadas).
+            log.info("Sin OPENAI_API_KEY: se usan solo los %d embeddings de la caché.",
+                     len(_emb_cache))
+            return SOLO_CACHE
+        from openai import OpenAI
         log.info("Backend embeddings: OpenAI (%s)", OPENAI_EMBEDDING_MODEL)
         return OpenAI(api_key=api_key)
     elif backend == "local":

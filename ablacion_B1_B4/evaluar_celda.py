@@ -162,9 +162,14 @@ def evaluar_celda(celda: str, modo: str, umbral: float | None = None,
                   else config.MATCHER_UMBRAL)
     modelo = modelo or config.MATCHER_MODELO
 
-    # Con el backend de OpenAI, la clave se comprueba ANTES de empezar.
+    # Con el backend de OpenAI, la clave se comprueba ANTES de empezar si está
+    # definida. Sin clave se evalúa solo con la caché de embeddings que acompaña
+    # al repositorio; si falta algún término, el evaluador lo dice y se para.
     if config.MATCHER_BACKEND == "openai":
-        config.comprobar_clave_openai()
+        if os.getenv("OPENAI_API_KEY"):
+            config.comprobar_clave_openai()
+        else:
+            print("Sin OPENAI_API_KEY: se evalúa solo con la caché de embeddings.")
 
     ev = cargar_evaluador(umbral, config.MATCHER_BACKEND, modelo)
 
