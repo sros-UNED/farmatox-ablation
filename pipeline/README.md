@@ -36,6 +36,8 @@ Notes:
   `cupy-cuda12x` is installed.
 - **Snapshot.** CIMA content changes as SmPCs are revised, so running
   notebook 1 today gives a different corpus from the April 2026 snapshot used
-  in the paper.
+  in the paper. To work on that snapshot, download it from Zenodo
+  (`python ../descargar_datos.py --solo snapshot`) and start from notebook 3;
+  `--solo secciones` gives the output of notebook 4, to start from notebook 5.
 - The extractor and evaluator code of notebooks 5 and 6 is reused, unchanged
   except for paths, by the ablation study (`../ablacion_B1_B4/vendor/`).
