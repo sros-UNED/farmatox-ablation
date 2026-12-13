@@ -50,6 +50,7 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
     ├── representaciones/         # materialised inputs A.json, B.json, C.json (+ snapshot_gt.json)
     ├── predicciones/             # model outputs of the 14 configurations, with telemetry
     ├── evaluaciones/             # scores of every configuration (semantic matching, thresholds 0.70–0.95)
+    ├── embeddings_cache_openai.json.gz   # matcher embeddings of every term in the stored outputs
     ├── clave_muestra.csv         # key of the blind adjudication sample
     └── muestra_emparejador.xlsx  # adjudication sheet (sheet "anotado": expert verdicts)
 ```
@@ -77,7 +78,7 @@ and the variants with PyTorch (local SapBERT matcher) or for a GPU server.
 
 All commands below are run from `ablacion_B1_B4/`.
 
-**1. From the stored outputs (no API key, no GPU).** The model outputs and the
+**1. From the stored scores (no API key, no GPU).** The model outputs and the
 scores of the 14 configurations are included, so the results matrix of the
 paper is rebuilt with:
 
@@ -93,8 +94,12 @@ re-run from scratch:
 python baselines.py --extractor lexico-inducido --condicion C
 ```
 
-**2. Re-scoring the predictions.** The semantic matcher uses OpenAI
-`text-embedding-3-small`, so `OPENAI_API_KEY` must be set in `.env`:
+**2. Re-scoring the predictions (no API key).** The semantic matcher uses
+OpenAI `text-embedding-3-small`. The embeddings of every term in the stored
+outputs are included (`embeddings_cache_openai.json.gz`, 2,349 terms), so
+re-scoring needs no key; `OPENAI_API_KEY` is only needed to score new outputs
+with terms that are not in the cache, and the evaluator says which term is
+missing if that happens:
 
 ```bash
 python evaluar_celda.py --listar
@@ -131,7 +136,7 @@ Local settings are read from `.env` at the repository root (copy
 
 | Variable | Used for | Default |
 |---|---|---|
-| `OPENAI_API_KEY` | GPT-4o and the semantic matcher | — |
+| `OPENAI_API_KEY` | GPT-4o, and the matcher for terms not in the embeddings cache | — |
 | `FARMATOX_OUTPUTS` | data folder shared by the notebooks and the ablation | `salidas_pipeline/` |
 | `FICHAS_JSON`, `MEDICAMENTOS_PKL`, `GROUND_TRUTH_XLSX` | individual input files | inside the data folder / repository root |
 | `VLLM_URL` | vLLM server for the open-weight models | `http://localhost:8000/v1` |
