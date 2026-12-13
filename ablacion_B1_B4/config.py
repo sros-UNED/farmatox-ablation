@@ -575,9 +575,13 @@ if __name__ == "__main__":
     print("MEDICAMENTOS_PKL :", MEDICAMENTOS_PKL, "->", _estado(MEDICAMENTOS_PKL))
     print("GROUND_TRUTH_XLSX:", GROUND_TRUTH_XLSX, "->", _estado(GROUND_TRUTH_XLSX))
     print("ENV_FILE         :", ENV_FILE, "->", _estado(ENV_FILE))
-    try:
-        comprobar_clave_openai()
-        k = os.getenv("OPENAI_API_KEY", "")
-        print(f"OPENAI_API_KEY   : OK (longitud {len(k)}, prefijo {k[:8]!r})")
-    except SystemExit as e:
-        print(f"OPENAI_API_KEY   : PROBLEMA{e}")
+    if not os.getenv("OPENAI_API_KEY"):
+        print("OPENAI_API_KEY   : no definida. Solo hace falta para ejecutar GPT-4o y para\n"
+              "                   evaluar términos que no estén en la caché de embeddings.")
+    else:
+        try:
+            comprobar_clave_openai()
+            k = os.getenv("OPENAI_API_KEY", "")
+            print(f"OPENAI_API_KEY   : OK (longitud {len(k)}, prefijo {k[:8]!r})")
+        except SystemExit as e:
+            print(f"OPENAI_API_KEY   : PROBLEMA{e}")

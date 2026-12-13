@@ -25,3 +25,4 @@ cache_html_cima/
 .venv/
 ablacion_B1_B4/matriz/
 ablacion_B1_B4/respuestas_crudas/
+ablacion_B1_B4/evaluaciones/*.xlsx
