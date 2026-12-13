@@ -34,11 +34,24 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent            # .../farmatox/ablacion_B1_B4
 BASE = RAIZ.parent                                # .../farmatox
 
-# Fichero .env con las credenciales (OPENAI_API_KEY). No se versiona.
-ENV_FILE = BASE / ".env"
+# Fichero .env de la raíz del repositorio: credenciales (OPENAI_API_KEY) y
+# rutas locales (FARMATOX_OUTPUTS, ...). No se versiona; la plantilla es
+# .env.example. Se puede apuntar a otro con FARMATOX_ENV.
+ENV_FILE = Path(os.getenv("FARMATOX_ENV", BASE / ".env"))
 
-# Salidas del pipeline original (fuera del repositorio).
-OUTPUTS = Path(os.getenv("FARMATOX_OUTPUTS", "/Users/salvador/farmatox_outputs/datos correctos"))
+# Se lee al importar, SIN pisar lo que ya esté definido en el entorno, para que
+# las rutas de este módulo se puedan fijar en el .env.
+try:
+    from dotenv import load_dotenv
+    if ENV_FILE.exists():
+        load_dotenv(ENV_FILE, override=False)
+except (ImportError, OSError):
+    pass
+
+# Salidas de los notebooks del pipeline (pipeline/). Por defecto, la carpeta
+# salidas_pipeline/ de la raíz del repositorio, que no se versiona; si los
+# ficheros están en otro sitio, se indica con FARMATOX_OUTPUTS en el .env.
+OUTPUTS = Path(os.getenv("FARMATOX_OUTPUTS", BASE / "salidas_pipeline")).expanduser()
 
 # Entrada: árbol de contenido por medicamento, con principios activos ya
 # canonicalizados. Es la salida del notebook 4 (~318 MB).
@@ -532,6 +545,19 @@ def comprobar_clave_openai(obligatoria: bool = True) -> str:
         raise SystemExit("\n" + msg + "\n")
     print("[AVISO] " + msg)
     return clave
+
+
+def ruta_publica(p: Path | str) -> str:
+    """
+    Forma de una ruta que se puede grabar en un fichero de salida versionado:
+    relativa a la raíz del repositorio si está dentro de él, y si no solo el
+    nombre del fichero. Así los ficheros publicados no llevan rutas personales.
+    """
+    p = Path(p).expanduser()
+    try:
+        return p.resolve().relative_to(BASE).as_posix()
+    except (ValueError, OSError):
+        return p.name
 
 
 def _estado(p: Path) -> str:

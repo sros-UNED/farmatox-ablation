@@ -35,25 +35,29 @@ if args.exportar_neo4j:
     exportar_csvs_neo4j(args.salida, args.exportar_neo4j)
 
 
-""" 
+"""
 
 import argparse
+import os
+from pathlib import Path
+
+# Rutas por defecto relativas a la raíz del repositorio
+# (vendor/ → ablacion_B1_B4/ → raíz). La carpeta de salidas del pipeline
+# se cambia con la variable de entorno FARMATOX_OUTPUTS.
+_RAIZ_REPO = Path(__file__).resolve().parents[2]
+_SALIDAS = Path(os.getenv("FARMATOX_OUTPUTS", _RAIZ_REPO / "salidas_pipeline")).expanduser()
 
 parser = argparse.ArgumentParser(
     description="FarmaTox — Extracción de reacciones adversas para Neo4j"
 )
 parser.add_argument(
     "--entrada",
-    default=os.path.expanduser(
-        "~/farmatox_outputs/datos correctos/secciones_con_consenso_OK.json"
-    ),
+    default=str(_SALIDAS / "secciones_con_consenso_OK.json"),
     help="Ruta al JSON de entrada (secciones_con_consenso_OK.json)",
 )
 parser.add_argument(
     "--salida",
-    default=os.path.expanduser(
-        "~/farmatox_outputs/datos correctos/reacciones_extraidas_EVALUACION.json"
-    ),
+    default=str(_SALIDAS / "reacciones_extraidas_EVALUACION.json"),
     help="Ruta al JSON de salida",
 )
 parser.add_argument(
@@ -72,7 +76,7 @@ parser.add_argument(
     ),
 )
 parser.add_argument(
-    "--eval-excel", default='/Users/salvador/GitHub/farmatox/ground_truth_1.xlsx',
+    "--eval-excel", default=str(_RAIZ_REPO / "ground_truth_meddra_limpio.xlsx"),
     help="Excel de evaluación: si se indica, solo se procesan esos medicamentos."
 )
 

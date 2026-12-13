@@ -4,7 +4,7 @@ ejecutar_celda.py — ejecuta UNA celda de la matriz (extractor x condición)
 
 Reutiliza el código original sin reimplementarlo: importa
 `vendor/farmatox_extractor.py`, que es la celda 7 del notebook
-`5_json_enrichement.ipynb` extraída literalmente. El SYSTEM_PROMPT y el esquema
+`pipeline/5_enriqueciendo_json_final.ipynb` extraída literalmente. El SYSTEM_PROMPT y el esquema
 de salida son por tanto byte a byte los mismos en todas las condiciones; lo
 único que cambia entre A/B y C'/C es el mensaje de usuario, porque en A y B no
 hay árbol que describir.

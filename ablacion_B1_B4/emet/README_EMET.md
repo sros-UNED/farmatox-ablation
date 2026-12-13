@@ -1,5 +1,9 @@
 # Celda de modelo abierto en emet
 
+> *emet* es el alias SSH del servidor con GPU del grupo, en el que se
+> ejecutaron los modelos abiertos. En otra máquina, sustitúyelo por el de tu
+> servidor; las órdenes son las mismas.
+
 > **emet ya tiene su entorno montado y funcionando, en un contenedor de NVIDIA.
 > NO se toca.** El paso 2 de este documento (crear conda env, instalar torch)
 > queda ANULADO: existe solo para una máquina que empiece de cero. En emet se
@@ -62,7 +66,7 @@ Cuenta unas **3 o 4 horas** por las cuatro condiciones, generando de una en una.
 En el portátil:
 
 ```bash
-cd /Users/salvador/GitHub/farmatox/ablacion_B1_B4
+cd farmatox-ablation/ablacion_B1_B4
 bash preparar_paquete_emet.sh
 scp ~/farmatox_abl_emet.tar.gz emet:~/
 ```
@@ -224,7 +228,7 @@ tar czf ~/resultados_llama31.tar.gz predicciones/llama-3.1-8b__*.json logs/
 En el portátil:
 
 ```bash
-cd /Users/salvador/GitHub/farmatox/ablacion_B1_B4
+cd farmatox-ablation/ablacion_B1_B4
 scp emet:~/resultados_llama31.tar.gz .
 tar xzf resultados_llama31.tar.gz
 python evaluar_celda.py --todas

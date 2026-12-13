@@ -4,13 +4,21 @@
 
 #if __name__ == "__main__":
 import argparse
+import os
+from pathlib import Path
+
+# Rutas por defecto relativas a la raíz del repositorio
+# (vendor/ → ablacion_B1_B4/ → raíz). La carpeta de salidas del pipeline
+# se cambia con la variable de entorno FARMATOX_OUTPUTS.
+_RAIZ_REPO = Path(__file__).resolve().parents[2]
+_SALIDAS = Path(os.getenv("FARMATOX_OUTPUTS", _RAIZ_REPO / "salidas_pipeline")).expanduser()
 
 parser = argparse.ArgumentParser(
     description="Evaluador de rendimiento del extractor farmatox",
     formatter_class=argparse.RawTextHelpFormatter,
 )
-parser.add_argument("excel",  default="/Users/salvador/GitHub/farmatox/ground_truth_meddra_limpio.xlsx", help="Excel con ground truth")
-parser.add_argument("json_pred", default="/Users/salvador/farmatox_outputs/datos correctos/reacciones_extraidas_EVALUACION.json" ,help="JSON de predicciones (farmatox_extractor)")
+parser.add_argument("excel",  default=str(_RAIZ_REPO / "ground_truth_meddra_limpio.xlsx"), help="Excel con ground truth")
+parser.add_argument("json_pred", default=str(_SALIDAS / "reacciones_extraidas_EVALUACION.json"), help="JSON de predicciones (farmatox_extractor)")
 parser.add_argument("--json-out", default="farmatox_evaluacion.json",
                     help="Ruta JSON de salida  (default: farmatox_metrica_evaluacion.json)")
 parser.add_argument("--xlsx-out", default="farmatox_metrica_evaluacion.xlsx",
@@ -48,11 +56,9 @@ evaluar(
 )
 """
 
-# 1. Defines tus rutas
-#ruta_excel = "/home/sros/farmatox/ground_truth_1.xlsx"
-#ruta_json = "/home/sros/farmatox/reacciones_extraidas_EVALUACION.json"
-ruta_excel = "/workspace/ground_truth_meddra_limpio.xlsx"
-ruta_json = "/workspace/reacciones_extraidas_EVALUACION.json"
+# 1. Rutas (relativas a la raíz del repositorio; ver arriba)
+ruta_excel = str(_RAIZ_REPO / "ground_truth_meddra_limpio.xlsx")
+ruta_json = str(_SALIDAS / "reacciones_extraidas_EVALUACION.json")
 # 2. Llamas a la función directamente (¡mucho más limpio!)
 evaluar(
     ruta_excel, 

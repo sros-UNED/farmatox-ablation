@@ -70,7 +70,9 @@ except ImportError:
 # entorno / argumentos CLI
 # ============================================================
 
-ENV_FILE = Path("/Users/salvador/GitHub/farmatox/.env")
+# Fichero .env en la raíz del repositorio (vendor/ → ablacion_B1_B4/ → raíz).
+# Se puede apuntar a otro con la variable de entorno FARMATOX_ENV.
+ENV_FILE = Path(os.getenv("FARMATOX_ENV", Path(__file__).resolve().parents[2] / ".env"))
 
 PROVEEDOR_ACTIVO = os.getenv("PROVEEDOR", "openai")
 # opciones: "anthropic" | "openai" | "gemini" | "llama_local"

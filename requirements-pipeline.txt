@@ -1,3 +1,7 @@
+# Dependencies of the pipeline notebooks (pipeline/).
+# Pinned versions are the ones used to build the corpus. Notebook 4 also
+# installs the scispaCy models it needs from its first cells.
+
 numpy==1.26.4
 pandas==2.2.2
 python-dotenv==1.0.1
@@ -5,13 +9,29 @@ qwikidata==0.4.2
 
 spacy==3.7.5
 thinc==8.2.5
-
+spacy-transformers
 scispacy==0.5.4
-
-cupy-cuda12x==12.3.0
 
 torch==2.2.2
 torchvision==0.17.2
 torchaudio==2.2.2
-
+transformers
+sentence-transformers
 sentencepiece==0.2.2
+
+# Other packages imported by the notebooks (versions not pinned)
+requests
+tqdm
+beautifulsoup4
+markdownify
+pandarallel
+pyarrow
+openpyxl
+deep-translator
+SPARQLWrapper
+openai
+anthropic
+google-generativeai
+
+# Only on machines with an NVIDIA GPU and CUDA 12 (spaCy on GPU):
+# cupy-cuda12x==12.3.0

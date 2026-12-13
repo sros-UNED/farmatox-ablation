@@ -112,7 +112,7 @@ def main() -> None:
 
     snapshot: dict = {
         "_meta": {
-            "origen": str(config.MEDICAMENTOS_PKL),
+            "origen": config.ruta_publica(config.MEDICAMENTOS_PKL),
             "n_fichas_corpus": int(len(df)),
             "n_fichas_snapshot": int(len(sel)),
             **config.resumen(),

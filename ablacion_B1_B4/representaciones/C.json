@@ -2,8 +2,8 @@
  "_meta": {
   "condicion": "C",
   "n_medicamentos": 26,
-  "fichas_json": "/Users/salvador/farmatox_outputs/datos correctos/secciones_con_consenso_OK.json",
-  "ground_truth": "/Users/salvador/GitHub/farmatox/ground_truth_meddra_limpio.xlsx",
+  "fichas_json": "secciones_con_consenso_OK.json",
+  "ground_truth": "ground_truth_meddra_limpio.xlsx",
   "huella_config": "e7836e676fa3",
   "temperatura": 0.0,
   "max_tokens_respuesta": 16000,

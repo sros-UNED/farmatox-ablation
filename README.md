@@ -1,50 +1,147 @@
-# FarmaTox ablation: discourse-aware scaffolding for adverse drug reaction extraction from Spanish SmPCs
+# FarmaTox: extraction of adverse drug reactions from Spanish SmPCs
 
-Code and annotated corpus for the study
+Code and annotated corpus behind FarmaTox, a point-of-care application built on
+a knowledge graph of adverse drug reaction (ADR) – system organ class (SOC) –
+frequency triplets extracted from Section 4.8 of Spanish Summaries of Product
+Characteristics (SmPCs, *fichas técnicas*), and behind the ablation study that
+chose the extraction configuration.
 
-> **Discourse-aware document scaffolding for extracting relations between adverse drug reactions, system organ classes and frequencies in Spanish summaries of product characteristics: does it still help large language models?**
-> S. Ros, E. Villamañan, M. Diaconu, L. González-García, R. Álvarez-Sala, C. Carpio. *Manuscript under review.*
+> S. Ros, E. Villamañán, M. Diaconu, L. González-García, R. Álvarez-Sala, C. Carpio.
+> *Manuscript under review; full reference to be added on publication.*
 
-The study crosses three representations of Section 4.8 of Spanish Summaries of Product Characteristics (SmPCs, *fichas técnicas*) with five extraction systems, and scores the joint extraction of each adverse drug reaction (ADR) together with its MedDRA System Organ Class (SOC) and its frequency category.
+The ablation crosses three representations of Section 4.8 with five extractors
+and scores the joint extraction of each ADR with its SOC and its frequency:
 
-| Condition | Input given to the extractor |
+| Representation | Input given to the extractor |
 |---|---|
 | **A** | Raw HTML of Section 4.8, as served by CIMA (AEMPS) |
 | **B** | Flattened Markdown: markup, emphasis and table borders removed |
-| **C** | Discourse-aware scaffolding: the section rebuilt as an explicit heading hierarchy (recursive tree) |
+| **C** | Discourse-aware scaffold: the section rebuilt as an explicit heading hierarchy with its active substances |
 
-Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo 12B, Llama 3.3 70B (FP8) and GPT-4o.
+Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
+12B, Llama 3.3 70B (FP8) and GPT-4o.
 
-## Repository contents
+## Repository layout
 
 ```
 .
-├── ground_truth_meddra_limpio.xlsx   # annotated corpus (gold standard)
-├── 1_ … 7_*.ipynb                    # pipeline notebooks: CIMA download → preprocessing → gold standard
-├── cima/                             # CIMA API client used by the notebooks
-├── requirements-pipeline.txt         # dependencies of the notebooks
-└── ablacion_B1_B4/                   # ablation study
-    ├── README.md                     # detailed guide (Spanish): environment, every step, all commands
-    ├── config.py                     # paths, models, prompt, matcher settings
-    ├── representaciones.py           # builds conditions A, B and C
-    ├── ejecutar_celda.py             # runs one extractor on one condition
-    ├── baselines.py                  # dictionary baseline (induced lexicon)
-    ├── evaluar_celda.py              # scoring: semantic / exact matching, thresholds
-    ├── agregar_matriz.py             # aggregates all cells into the results matrix
-    ├── muestra_emparejador.py, segundo_emparejador.py   # blind adjudication sample of the matcher
-    ├── curva_umbral.py, generar_robustez_umbral.py      # threshold sensitivity analysis
-    ├── vendor/                       # FarmaTox extractor and evaluator modules
-    ├── emet/                         # scripts to serve the open-weight models with vLLM
-    ├── representaciones/             # materialised inputs: A.json, B.json, C.json (+ snapshot_gt.json)
-    ├── predicciones/                 # model outputs for the 14 configurations (+ telemetry)
-    ├── evaluaciones/                 # per-configuration scores: semantic matching at 0.85 and at six thresholds (0.70–0.95)
-    ├── clave_muestra.csv             # key of the blind adjudication sample
-    └── muestra_emparejador.xlsx      # adjudication sheet
+├── README.md                     # this file
+├── .env.example                  # template for local settings and credentials
+├── ground_truth_meddra_limpio.xlsx   # gold standard: 1,934 annotated triplets, 26 SmPCs
+├── cima/                         # CIMA API client
+├── pipeline/                     # corpus pipeline: CIMA download → scaffold → extraction
+│   ├── README.md                 # what each notebook does, inputs and outputs
+│   ├── rutas.py                  # shared paths (data folder, .env)
+│   └── 1_ … 7_*.ipynb
+├── requirements-pipeline.txt     # dependencies of the notebooks
+└── ablacion_B1_B4/               # ablation study
+    ├── README.md                 # detailed guide (Spanish): every step and option
+    ├── config.py                 # paths, models, prompt settings, matcher settings
+    ├── preparar_snapshot.py      # frozen Section 4.8 snapshot of the 26 SmPCs
+    ├── representaciones.py       # builds representations A, B and C
+    ├── ejecutar_celda.py         # runs one extractor on one representation
+    ├── baselines.py              # dictionary baseline
+    ├── evaluar_celda.py          # scoring: semantic and exact matching, thresholds
+    ├── agregar_matriz.py         # aggregates all configurations into the results matrix
+    ├── muestra_emparejador.py, segundo_emparejador.py   # blind adjudication of the matcher
+    ├── curva_umbral.py, generar_robustez_umbral.py      # threshold sensitivity
+    ├── vendor/                   # FarmaTox extractor and evaluator (from notebooks 5 and 6)
+    ├── emet/                     # serving the open-weight models with vLLM on a GPU server
+    ├── representaciones/         # materialised inputs A.json, B.json, C.json (+ snapshot_gt.json)
+    ├── predicciones/             # model outputs of the 14 configurations, with telemetry
+    ├── evaluaciones/             # scores of every configuration (semantic matching, thresholds 0.70–0.95)
+    ├── clave_muestra.csv         # key of the blind adjudication sample
+    └── muestra_emparejador.xlsx  # adjudication sheet (sheet "anotado": expert verdicts)
 ```
 
-## Annotated corpus
+## Getting started
 
-`ground_truth_meddra_limpio.xlsx` contains 1,934 annotations from 26 Spanish SmPCs. Each row is one ADR with its frequency and SOC:
+Any computer with Python 3.11 or later:
+
+```bash
+git clone https://github.com/sros-UNED/farmatox-ablation.git
+cd farmatox-ablation
+
+python3 -m venv .venv                 # or: conda create -n farmatox-abl python=3.11
+source .venv/bin/activate             # Windows: .venv\Scripts\activate
+pip install -r ablacion_B1_B4/requirements-local.txt
+
+cp .env.example .env                  # add your OpenAI key only if you need it (see below)
+python ablacion_B1_B4/config.py       # prints the configuration and checks the paths
+```
+
+`ablacion_B1_B4/crear_entorno.sh` creates the same environment with conda,
+and the variants with PyTorch (local SapBERT matcher) or for a GPU server.
+
+## Reproducing the results
+
+All commands below are run from `ablacion_B1_B4/`.
+
+**1. From the stored outputs (no API key, no GPU).** The model outputs and the
+scores of the 14 configurations are included, so the results matrix of the
+paper is rebuilt with:
+
+```bash
+python agregar_matriz.py --modo u0.85     # operating threshold of the paper
+python agregar_matriz.py --modo u0.70     # or any of 0.70, 0.75, 0.80, 0.90, 0.95
+```
+
+The tables go to `matriz/`. The dictionary baseline needs no model and can be
+re-run from scratch:
+
+```bash
+python baselines.py --extractor lexico-inducido --condicion C
+```
+
+**2. Re-scoring the predictions.** The semantic matcher uses OpenAI
+`text-embedding-3-small`, so `OPENAI_API_KEY` must be set in `.env`:
+
+```bash
+python evaluar_celda.py --listar
+python evaluar_celda.py --celda gpt-4o__C --umbral 0.85
+python evaluar_celda.py --todas           # every configuration, semantic and exact matching
+```
+
+**3. Re-running the extractors.** GPT-4o needs `OPENAI_API_KEY`. The open-weight
+models are served with vLLM on a GPU server (see `emet/README_EMET.md`), and
+the server address goes in `VLLM_URL`.
+
+```bash
+python ejecutar_celda.py --extractor gpt-4o --condicion C
+```
+
+**4. Rebuilding the representations from scratch.** This needs two large
+intermediate files produced by the pipeline notebooks
+(`secciones_con_consenso_OK.json` and `medicamentos.pkl`), which are not in this
+repository. Place them in the data folder (`salidas_pipeline/` by default, or
+the folder given by `FARMATOX_OUTPUTS`) and run:
+
+```bash
+python preparar_snapshot.py
+python representaciones.py --todas
+```
+
+The full guide, with every option, is in
+[`ablacion_B1_B4/README.md`](ablacion_B1_B4/README.md) (Spanish).
+
+## Configuration
+
+Local settings are read from `.env` at the repository root (copy
+`.env.example`). Nothing in the code depends on where the repository is cloned.
+
+| Variable | Used for | Default |
+|---|---|---|
+| `OPENAI_API_KEY` | GPT-4o and the semantic matcher | — |
+| `FARMATOX_OUTPUTS` | data folder shared by the notebooks and the ablation | `salidas_pipeline/` |
+| `FICHAS_JSON`, `MEDICAMENTOS_PKL`, `GROUND_TRUTH_XLSX` | individual input files | inside the data folder / repository root |
+| `VLLM_URL` | vLLM server for the open-weight models | `http://localhost:8000/v1` |
+
+`.env` is ignored by git and must never be committed.
+
+## Gold standard
+
+`ground_truth_meddra_limpio.xlsx` contains 1,934 annotations from 26 Spanish
+SmPCs. Each row is one ADR with its frequency and SOC:
 
 | Column | Content |
 |---|---|
@@ -55,33 +152,21 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo 1
 | `FRECUENCIA` | Frequency category (four-level scale: very common, common, uncommon, not specified) |
 | `SISTEMA` | MedDRA System Organ Class (Spanish nomenclature) |
 
-The annotation was carried out by Pharmacy and Pulmonology residents under the supervision of specialists of the Pharmacovigilance Unit of Hospital Universitario La Paz (Madrid).
-
-## Reproducing the results
-
-The detailed, step-by-step guide is in [`ablacion_B1_B4/README.md`](ablacion_B1_B4/README.md). In short:
-
-```bash
-cd ablacion_B1_B4
-bash crear_entorno.sh                 # conda environment (see the guide for local-torch / gpu variants)
-python config.py                      # checks paths and credentials
-python ejecutar_celda.py --extractor gpt-4o --condicion C
-python evaluar_celda.py --todas       # semantic and exact matching for every cell
-python agregar_matriz.py --modo semantico
-```
-
-Notes:
-
-- **Credentials.** GPT-4o and the `text-embedding-3-small` matcher need an OpenAI key in a `.env` file at the repository root (`OPENAI_API_KEY=...`). It is not included and must never be committed.
-- **Starting point.** The three representations are already materialised in `ablacion_B1_B4/representaciones/`, so the ablation can be reproduced from them. Rebuilding them from scratch requires two large intermediate files produced by the notebooks (`secciones_con_consenso_OK.json` and `medicamentos.pkl`), which are not distributed; their paths are set with the `FICHAS_JSON` and `MEDICAMENTOS_PKL` environment variables (see `config.py`).
-- **Package name.** The notebooks import the CIMA client as `farmatox.cima`. Clone the repository into a folder named `farmatox`, or add its parent directory to `PYTHONPATH`.
-- **Model outputs.** `predicciones/` and `evaluaciones/` contain the outputs of the 14 configurations reported in the paper (conditions A, B and C for the four language models; B and C for the dictionary baseline), so all scores can be recomputed without calling any model.
+The annotation was carried out by Pharmacy and Pulmonology residents under the
+supervision of specialists of the Pharmacovigilance Unit of Hospital
+Universitario La Paz (Madrid).
 
 ## Data sources and terminology
 
-- SmPC texts were retrieved from CIMA, the medicines information service of the Spanish Agency of Medicines and Medical Devices (AEMPS), as a single snapshot in April 2026.
-- SOC labels follow the MedDRA terminology. MedDRA® is a registered trademark of the International Council for Harmonisation (ICH); use of MedDRA is subject to the licence terms of the MedDRA MSSO.
+- SmPC texts were retrieved from CIMA, the medicines information service of the
+  Spanish Agency of Medicines and Medical Devices (AEMPS), as a single snapshot
+  in April 2026. The AEMPS legal notice authorises the reproduction of its
+  contents provided that the source and the date of the last update are cited.
+- SOC labels follow the MedDRA terminology. MedDRA® is a registered trademark of
+  the International Council for Harmonisation (ICH); use of MedDRA is subject to
+  the licence terms of the MedDRA MSSO.
 
 ## Citation
 
-If you use this code or corpus, please cite the paper above (full reference to be added on publication).
+If you use this code or corpus, please cite the paper above (full reference to
+be added on publication).

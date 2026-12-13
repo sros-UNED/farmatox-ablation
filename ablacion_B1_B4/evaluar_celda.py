@@ -3,7 +3,7 @@ evaluar_celda.py — evalúa una celda de la matriz con el matcher FIJADO
 ======================================================================
 
 Envuelve el evaluador original (`vendor/farmatox_evaluador.py`, celda 3 del
-notebook `6_evaluation.ipynb`) sin modificarlo.
+notebook `pipeline/6_evaluacion.ipynb`) sin modificarlo.
 
 Por qué hace falta una envoltura
 --------------------------------
