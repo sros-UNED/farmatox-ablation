@@ -211,6 +211,15 @@ Universitario La Paz (Madrid). It is also archived on Zenodo
   the International Council for Harmonisation (ICH); use of MedDRA is subject to
   the licence terms of the MedDRA MSSO.
 
+## Licence
+
+The code is released under the MIT licence (`LICENSE`). The data files in this
+repository (the gold standard, the representations, the model outputs and the
+scores) and the data archived on Zenodo are released under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0); the SmPC content they derive
+from is reproduced from CIMA (AEMPS), as described under *Data sources and
+terminology*.
+
 ## Citation
 
 If you use this code or corpus, please cite the paper above (full reference to

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "FarmaTox: extraction of adverse drug reactions from Spanish SmPCs (code)"
+authors:
+  - family-names: Ros
+    given-names: Salvador
+    affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
+  - family-names: Villamañán
+    given-names: Elena
+    affiliation: "Hospital Universitario La Paz"
+  - family-names: Diaconu
+    given-names: Mara-Gabriela
+    affiliation: "Norwegian University of Science and Technology (NTNU)"
+  - family-names: González-García
+    given-names: Lino
+    affiliation: "Universidad de Alcalá"
+  - family-names: Álvarez-Sala
+    given-names: Rodolfo
+    affiliation: "Hospital Universitario La Paz"
+  - family-names: Carpio Segura
+    given-names: Carlos
+    affiliation: "Hospital Universitario La Paz"
+license: MIT
+repository-code: "https://github.com/sros-UNED/farmatox-ablation"
+keywords:
+  - Pharmacovigilance
+  - Adverse drug reactions
+  - Large language models
+  - Information extraction
+  - SmPC
+  - Knowledge graph
+references:
+  - type: data
+    title: "FarmaTox: gold standard, CIMA corpus and extracted triplets"
+    doi: "10.5281/zenodo.22256894"
+    authors:
+      - name: "The FarmaTox authors"

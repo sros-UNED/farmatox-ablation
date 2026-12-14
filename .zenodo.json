@@ -1,0 +1,20 @@
+{
+  "title": "FarmaTox: extraction of adverse drug reactions from Spanish SmPCs (code)",
+  "upload_type": "software",
+  "description": "<p>Code of FarmaTox, a point-of-care application built on a knowledge graph of adverse drug reaction (ADR) – system organ class (SOC) – frequency triplets extracted from Section 4.8 of Spanish Summaries of Product Characteristics (SmPCs) published by the AEMPS through CIMA, and of the ablation study that chose the extraction configuration.</p><p>It includes the corpus pipeline (CIMA download, discourse-aware scaffold, extraction), the ablation study (three representations of Section 4.8 crossed with five extractors, with the stored model outputs and scores), a single script that regenerates the tables of the paper (<code>ablacion_B1_B4/reproducir.py</code>), the export of the knowledge graph and a script that downloads the corpus data (<code>descargar_datos.py</code>).</p><p>The gold standard and the corpus data are archived separately: https://doi.org/10.5281/zenodo.22256894. Code under the MIT licence; data files in the repository under CC BY 4.0.</p>",
+  "creators": [
+    {"name": "Ros, Salvador", "affiliation": "Universidad Nacional de Educación a Distancia (UNED)"},
+    {"name": "Villamañán, Elena", "affiliation": "Hospital Universitario La Paz"},
+    {"name": "Diaconu, Mara-Gabriela", "affiliation": "Norwegian University of Science and Technology (NTNU)"},
+    {"name": "González-García, Lino", "affiliation": "Universidad de Alcalá"},
+    {"name": "Álvarez-Sala, Rodolfo", "affiliation": "Hospital Universitario La Paz"},
+    {"name": "Carpio Segura, Carlos", "affiliation": "Hospital Universitario La Paz"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["Pharmacovigilance", "Adverse drug reactions", "Large language models", "Information extraction", "SmPC", "Knowledge graph"],
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.22256894", "relation": "references", "scheme": "doi", "resource_type": "dataset"}
+  ]
+}
