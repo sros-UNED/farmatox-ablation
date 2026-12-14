@@ -28,7 +28,9 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
 ├── README.md                     # this file
 ├── .env.example                  # template for local settings and credentials
 ├── ground_truth_meddra_limpio.xlsx   # gold standard: 1,934 annotated triplets, 26 SmPCs
+├── descargar_datos.py            # downloads the corpus data from Zenodo (see "Data")
 ├── cima/                         # CIMA API client
+├── grafo/                        # export of the FarmaTox knowledge graph to CSV
 ├── pipeline/                     # corpus pipeline: CIMA download → scaffold → extraction
 │   ├── README.md                 # what each notebook does, inputs and outputs
 │   ├── rutas.py                  # shared paths (data folder, .env)
@@ -37,6 +39,7 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
 └── ablacion_B1_B4/               # ablation study
     ├── README.md                 # detailed guide (Spanish): every step and option
     ├── reproducir.py             # one command: regenerates the tables of the paper
+    ├── regenerar_grafo_70b.py    # Llama 3.3 70B extraction over the whole corpus (knowledge graph)
     ├── articulo/generar_tablas.py   # builds every table from the stored scores
     ├── config.py                 # paths, models, prompt settings, matcher settings
     ├── preparar_snapshot.py      # frozen Section 4.8 snapshot of the 26 SmPCs
@@ -125,10 +128,10 @@ python ejecutar_celda.py --extractor gpt-4o --condicion C
 ```
 
 **4. Rebuilding the representations from scratch.** This needs two large
-intermediate files produced by the pipeline notebooks
-(`secciones_con_consenso_OK.json` and `medicamentos.pkl`), which are not in this
-repository. Place them in the data folder (`salidas_pipeline/` by default, or
-the folder given by `FARMATOX_OUTPUTS`) and run:
+intermediate files produced by the pipeline notebooks. `secciones_con_consenso_OK.json`
+is on Zenodo (`python descargar_datos.py --solo secciones`, from the repository
+root); `medicamentos.pkl` is not distributed. With both in the data folder
+(`salidas_pipeline/` by default, or the folder given by `FARMATOX_OUTPUTS`), run:
 
 ```bash
 python preparar_snapshot.py
@@ -138,6 +141,32 @@ python representaciones.py --todas
 The full guide, with every step and option, is in
 [`ablacion_B1_B4/README.md`](ablacion_B1_B4/README.md); it also describes
 the files of the blind adjudication of the matcher.
+
+## Data (Zenodo)
+
+The corpus data are archived on Zenodo, together with the gold standard:
+**https://doi.org/10.5281/zenodo.25165131** (version 2.0; DOI of all versions
+10.5281/zenodo.22256894). From the repository root,
+
+```bash
+python descargar_datos.py                 # snapshot, scaffold, 70B extraction and graph
+python descargar_datos.py --solo 70b      # or one part: snapshot, secciones, 70b, grafo, gold
+```
+
+downloads them, checks their MD5 sums and places them in the data folder
+(`salidas_pipeline/`, or `FARMATOX_OUTPUTS`) under the names the notebooks and
+scripts expect:
+
+| Part | File in the data folder | Content |
+|---|---|---|
+| `snapshot` | `resultado_medicamento_preprocesado_parquet` | CIMA corpus as downloaded in April 2026 (26,708 SmPCs); input of notebook 3 |
+| `secciones` | `secciones_con_consenso_OK.json` | Discourse-aware scaffold of Section 4.8 of every SmPC; input of the extractor |
+| `70b` | `salida_70b/` | Triplets extracted with Llama 3.3 70B from the 14,629 marketed SmPCs |
+| `grafo` | `farmatox_grafo_tripletas.csv` | Triplets of the first version of the FarmaTox knowledge graph (see `grafo/`) |
+| `gold` | `ground_truth_meddra_limpio.xlsx` | The gold standard (also at the repository root) |
+
+The `README.md` of the Zenodo record describes every field, the provenance of
+each file and the licence.
 
 ## Configuration
 
@@ -169,7 +198,8 @@ SmPCs. Each row is one ADR with its frequency and SOC:
 
 The annotation was carried out by Pharmacy and Pulmonology residents under the
 supervision of specialists of the Pharmacovigilance Unit of Hospital
-Universitario La Paz (Madrid).
+Universitario La Paz (Madrid). It is also archived on Zenodo
+(https://doi.org/10.5281/zenodo.25165131).
 
 ## Data sources and terminology
 

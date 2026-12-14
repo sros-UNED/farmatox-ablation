@@ -95,9 +95,10 @@ root (template: `../.env.example`).
 
 `representaciones/` holds the exact inputs of every cell. To rebuild them you
 need two large files produced by the pipeline notebooks (`../pipeline/`):
-`medicamentos.pkl` (HTML and Markdown of every SmPC, for A and B) and
-`secciones_con_consenso_OK.json` (the heading trees with active substances,
-for C). Put them in the data folder (`FARMATOX_OUTPUTS`) and run:
+`medicamentos.pkl` (HTML and Markdown of every SmPC, for A and B), which is not
+distributed, and `secciones_con_consenso_OK.json` (the heading trees with active
+substances, for C), which is on Zenodo (`python ../descargar_datos.py --solo
+secciones`). Put them in the data folder (`FARMATOX_OUTPUTS`) and run:
 
 ```bash
 python preparar_snapshot.py          # extracts the 26 SmPCs of the gold standard
