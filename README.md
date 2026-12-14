@@ -1,10 +1,11 @@
-# FarmaTox: extraction of adverse drug reactions from Spanish SmPCs
+# Code to reproduce the results of the FarmaTox paper
 
-Code and annotated corpus behind FarmaTox, a point-of-care application built on
-a knowledge graph of adverse drug reaction (ADR) – system organ class (SOC) –
-frequency triplets extracted from Section 4.8 of Spanish Summaries of Product
-Characteristics (SmPCs, *fichas técnicas*), and behind the ablation study that
-chose the extraction configuration.
+This repository contains the code to reproduce the results of the paper
+*FarmaTox: Bringing Adverse Drug Reaction Information from Spanish Regulatory Documents to the Point of Care*: the pipeline that extracts adverse drug reaction (ADR) – system
+organ class (SOC) – frequency triplets from Section 4.8 of Spanish Summaries of
+Product Characteristics (SmPCs, *fichas técnicas*), and the ablation study that
+chose the extraction configuration. The FarmaTox application itself is not part
+of this repository.
 
 > S. Ros, E. Villamañán, M. Diaconu, L. González-García, R. Álvarez-Sala, C. Carpio.
 > *Manuscript under review; full reference to be added on publication.*
@@ -29,6 +30,7 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
 ├── .env.example                  # template for local settings and credentials
 ├── ground_truth_meddra_limpio.xlsx   # gold standard: 1,934 annotated triplets, 26 SmPCs
 ├── descargar_datos.py            # downloads the corpus data from Zenodo (see "Data")
+├── estadisticas_corpus.py        # corpus figures given in the paper, computed from the Zenodo data
 ├── cima/                         # CIMA API client
 ├── grafo/                        # export of the FarmaTox knowledge graph to CSV
 ├── pipeline/                     # corpus pipeline: CIMA download → scaffold → extraction
@@ -166,7 +168,10 @@ scripts expect:
 | `gold` | `ground_truth_meddra_limpio.xlsx` | The gold standard (also at the repository root) |
 
 The `README.md` of the Zenodo record describes every field, the provenance of
-each file and the licence.
+each file and the licence. With the data downloaded, `python estadisticas_corpus.py`
+prints the corpus figures given in the paper (authorisation and marketing status,
+active substances, Section 4.8 trees and the counts of the Llama 3.3 70B
+extraction), each with the definition it uses.
 
 ## Configuration
 
@@ -210,6 +215,15 @@ Universitario La Paz (Madrid). It is also archived on Zenodo
 - SOC labels follow the MedDRA terminology. MedDRA® is a registered trademark of
   the International Council for Harmonisation (ICH); use of MedDRA is subject to
   the licence terms of the MedDRA MSSO.
+
+## Licence
+
+The code is released under the MIT licence (`LICENSE`). The data files in this
+repository (the gold standard, the representations, the model outputs and the
+scores) and the data archived on Zenodo are released under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0); the SmPC content they derive
+from is reproduced from CIMA (AEMPS), as described under *Data sources and
+terminology*.
 
 ## Citation
 
