@@ -1,10 +1,11 @@
-# FarmaTox: extraction of adverse drug reactions from Spanish SmPCs
+# Code to reproduce the results of the FarmaTox paper
 
-Code and annotated corpus behind FarmaTox, a point-of-care application built on
-a knowledge graph of adverse drug reaction (ADR) – system organ class (SOC) –
-frequency triplets extracted from Section 4.8 of Spanish Summaries of Product
-Characteristics (SmPCs, *fichas técnicas*), and behind the ablation study that
-chose the extraction configuration.
+This repository contains the code to reproduce the results of the paper
+*FarmaTox: Bringing Adverse Drug Reaction Information from Spanish Regulatory Documents to the Point of Care*: the pipeline that extracts adverse drug reaction (ADR) – system
+organ class (SOC) – frequency triplets from Section 4.8 of Spanish Summaries of
+Product Characteristics (SmPCs, *fichas técnicas*), and the ablation study that
+chose the extraction configuration. The FarmaTox application itself is not part
+of this repository.
 
 > S. Ros, E. Villamañán, M. Diaconu, L. González-García, R. Álvarez-Sala, C. Carpio.
 > *Manuscript under review; full reference to be added on publication.*

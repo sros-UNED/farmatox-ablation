@@ -1,38 +1,53 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "FarmaTox: extraction of adverse drug reactions from Spanish SmPCs (code)"
+title: 'Code to reproduce the results of "FarmaTox: Bringing Adverse Drug Reaction Information from Spanish Regulatory Documents to the Point of Care"'
 authors:
   - family-names: Ros
     given-names: Salvador
-    affiliation: "Universidad Nacional de Educación a Distancia (UNED)"
-  - family-names: Villamañán
-    given-names: Elena
-    affiliation: "Hospital Universitario La Paz"
-  - family-names: Diaconu
-    given-names: Mara-Gabriela
-    affiliation: "Norwegian University of Science and Technology (NTNU)"
-  - family-names: González-García
-    given-names: Lino
-    affiliation: "Universidad de Alcalá"
-  - family-names: Álvarez-Sala
-    given-names: Rodolfo
-    affiliation: "Hospital Universitario La Paz"
+    affiliation: "Universidad Nacional de Educación a Distancia"
+    orcid: "https://orcid.org/0000-0001-6330-4958"
   - family-names: Carpio Segura
     given-names: Carlos
     affiliation: "Hospital Universitario La Paz"
+    orcid: "https://orcid.org/0000-0003-4090-4306"
+  - family-names: Villamañán
+    given-names: Elena
+    affiliation: "Hospital Universitario La Paz"
+    orcid: "https://orcid.org/0000-0002-4289-7296"
+  - family-names: Gonzalez Garcia
+    given-names: Lino
+    affiliation: "Camilo José Cela University; Universidad de Alcalá"
+    orcid: "https://orcid.org/0000-0002-0442-3399"
+  - family-names: Diaconu
+    given-names: Mara-Gabriela
+    affiliation: "Norwegian University of Science and Technology"
+    orcid: "https://orcid.org/0000-0002-1482-8306"
+  - family-names: Álvarez-Sala
+    given-names: Rodolfo
+    affiliation: "Hospital Universitario La Paz"
+    orcid: "https://orcid.org/0000-0002-3442-670X"
 license: MIT
 repository-code: "https://github.com/sros-UNED/farmatox-ablation"
 keywords:
   - Pharmacovigilance
   - Adverse drug reactions
   - Large language models
-  - Information extraction
-  - SmPC
-  - Knowledge graph
+  - Neuro-Symbolic AI
 references:
   - type: data
     title: "FarmaTox: gold standard, CIMA corpus and extracted triplets"
     doi: "10.5281/zenodo.22256894"
     authors:
-      - name: "The FarmaTox authors"
+      - family-names: Ros
+        given-names: Salvador
+      - family-names: Carpio Segura
+        given-names: Carlos
+      - family-names: Villamañán
+        given-names: Elena
+      - family-names: Gonzalez Garcia
+        given-names: Lino
+      - family-names: Diaconu
+        given-names: Mara-Gabriela
+      - family-names: Álvarez-Sala
+        given-names: Rodolfo
