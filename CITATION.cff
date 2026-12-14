@@ -37,7 +37,7 @@ keywords:
 references:
   - type: data
     title: "FarmaTox: gold standard, CIMA corpus and extracted triplets"
-    doi: "10.5281/zenodo.22256894"
+    doi: "10.5281/zenodo.25165131"
     authors:
       - family-names: Ros
         given-names: Salvador

@@ -1,7 +1,7 @@
 {
   "title": "Code to reproduce the results of \"FarmaTox: Bringing Adverse Drug Reaction Information from Spanish Regulatory Documents to the Point of Care\"",
   "upload_type": "software",
-  "description": "<p>Code to reproduce the results of the paper <em>FarmaTox: Bringing Adverse Drug Reaction Information from Spanish Regulatory Documents to the Point of Care</em>. It does not contain the FarmaTox application.</p><p>It includes the notebooks of the corpus pipeline (download of Section 4.8 of the Spanish SmPCs from CIMA, AEMPS; discourse-aware scaffold; extraction of adverse drug reaction – system organ class – frequency triplets; evaluation), the ablation study (three representations of Section 4.8 crossed with five extractors, with the stored model outputs and scores), a single script that regenerates the tables of the paper (<code>ablacion_B1_B4/reproducir.py</code>), a script that downloads the corpus data (<code>descargar_datos.py</code>), the extraction of the whole corpus with Llama 3.3 70B (<code>ablacion_B1_B4/regenerar_grafo_70b.py</code>) and the export of the knowledge graph triplets (<code>grafo/</code>).</p><p>The gold standard and the corpus data are archived separately: https://doi.org/10.5281/zenodo.22256894. Code under the MIT licence; data files in the repository under CC BY 4.0.</p>",
+  "description": "<p>Code to reproduce the results of the paper <em>FarmaTox: Bringing Adverse Drug Reaction Information from Spanish Regulatory Documents to the Point of Care</em>. It does not contain the FarmaTox application.</p><p>It includes the notebooks of the corpus pipeline (download of Section 4.8 of the Spanish SmPCs from CIMA, AEMPS; discourse-aware scaffold; extraction of adverse drug reaction – system organ class – frequency triplets; evaluation), the ablation study (three representations of Section 4.8 crossed with five extractors, with the stored model outputs and scores), a single script that regenerates the tables of the paper (<code>ablacion_B1_B4/reproducir.py</code>), a script that downloads the corpus data (<code>descargar_datos.py</code>), the extraction of the whole corpus with Llama 3.3 70B (<code>ablacion_B1_B4/regenerar_grafo_70b.py</code>) and the export of the knowledge graph triplets (<code>grafo/</code>).</p><p>The gold standard and the corpus data are archived separately: https://doi.org/10.5281/zenodo.25165131. Code under the MIT licence; data files in the repository under CC BY 4.0.</p>",
   "creators": [
     {
       "name": "Ros, Salvador",
@@ -45,7 +45,7 @@
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.22256894",
+      "identifier": "10.5281/zenodo.25165131",
       "relation": "references",
       "scheme": "doi",
       "resource_type": "dataset"
