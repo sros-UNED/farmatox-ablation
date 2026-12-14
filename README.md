@@ -30,6 +30,7 @@ Extractors: an induced-lexicon dictionary baseline, Llama 3.1 8B, Mistral Nemo
 ├── .env.example                  # template for local settings and credentials
 ├── ground_truth_meddra_limpio.xlsx   # gold standard: 1,934 annotated triplets, 26 SmPCs
 ├── descargar_datos.py            # downloads the corpus data from Zenodo (see "Data")
+├── estadisticas_corpus.py        # corpus figures given in the paper, computed from the Zenodo data
 ├── cima/                         # CIMA API client
 ├── grafo/                        # export of the FarmaTox knowledge graph to CSV
 ├── pipeline/                     # corpus pipeline: CIMA download → scaffold → extraction
@@ -167,7 +168,10 @@ scripts expect:
 | `gold` | `ground_truth_meddra_limpio.xlsx` | The gold standard (also at the repository root) |
 
 The `README.md` of the Zenodo record describes every field, the provenance of
-each file and the licence.
+each file and the licence. With the data downloaded, `python estadisticas_corpus.py`
+prints the corpus figures given in the paper (authorisation and marketing status,
+active substances, Section 4.8 trees and the counts of the Llama 3.3 70B
+extraction), each with the definition it uses.
 
 ## Configuration
 

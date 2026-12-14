@@ -96,11 +96,13 @@ def andamiaje(datos: Path) -> None:
     with open(datos / "secciones_con_consenso_OK.json", encoding="utf-8") as f:
         fichas = json.load(f)
     con_arbol = [v for v in fichas.values() if v.get("arbol_contenido")]
-    comerc = sum(1 for v in con_arbol if v.get("comercializado"))
+    procesadas = [v for v in con_arbol if v.get("comercializado")]
+    varios = sum(1 for v in procesadas if (v.get("num_activos") or 0) >= 2)
     print("\n2. ANDAMIAJE DE LA SECCIÓN 4.8")
     print(f"   fichas                                        {len(fichas):>7,}")
     print(f"   con árbol no vacío                            {len(con_arbol):>7,}")
-    print(f"     de ellas, comercializadas (procesadas)      {comerc:>7,}")
+    print(f"     de ellas, comercializadas (procesadas)      {len(procesadas):>7,}")
+    print(f"       con dos o más principios activos          {varios:>7,}  ({pct(varios, len(procesadas))})")
 
 
 def sin_tildes(texto: str) -> str:
