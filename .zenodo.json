@@ -9,19 +9,9 @@
       "orcid": "0000-0001-6330-4958"
     },
     {
-      "name": "Carpio Segura, Carlos",
-      "affiliation": "Hospital Universitario La Paz",
-      "orcid": "0000-0003-4090-4306"
-    },
-    {
       "name": "Villamañán, Elena",
       "affiliation": "Hospital Universitario La Paz",
       "orcid": "0000-0002-4289-7296"
-    },
-    {
-      "name": "Gonzalez Garcia, Lino",
-      "affiliation": "Camilo José Cela University; Universidad de Alcalá",
-      "orcid": "0000-0002-0442-3399"
     },
     {
       "name": "Diaconu, Mara-Gabriela",
@@ -29,9 +19,19 @@
       "orcid": "0000-0002-1482-8306"
     },
     {
+      "name": "Gonzalez Garcia, Lino",
+      "affiliation": "Camilo José Cela University; Universidad de Alcalá",
+      "orcid": "0000-0002-0442-3399"
+    },
+    {
       "name": "Álvarez-Sala, Rodolfo",
       "affiliation": "Hospital Universitario La Paz",
       "orcid": "0000-0002-3442-670X"
+    },
+    {
+      "name": "Carpio Segura, Carlos",
+      "affiliation": "Hospital Universitario La Paz",
+      "orcid": "0000-0003-4090-4306"
     }
   ],
   "license": "MIT",
