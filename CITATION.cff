@@ -36,7 +36,7 @@ keywords:
   - Neuro-Symbolic AI
 references:
   - type: data
-    title: "FarmaTox: gold standard, CIMA corpus and extracted triplets"
+    title: "FarmaTox: gold standard, corpus and extracted triplets"
     doi: "10.5281/zenodo.25165131"
     authors:
       - family-names: Ros
